@@ -1,0 +1,326 @@
+{
+  "project_identity": {
+    "student_name": "Clément Faillet-Turon",
+    "role": "Étudiant en 2e année de Bachelor Marketing Digital & E-commerce Management",
+    "primary_objective": "Décrocher un stage de 5 mois dès cette année puis une alternance pour sa 3e année de Bachelor",
+    "site_language": "Français",
+    "featured_brand": "Songes Câlins (songescalins.fr)",
+    "aesthetic_direction": "Y2K Éditorial Raffiné & Audacieux (Warm Ivory, Dusty Pink, Deep Burgundy, Glossy 3D Chrome Details, Typographie expressive)",
+    "target_audience": "Recruteurs en agences créatives, directeurs e-commerce, responsables marketing digital D2C, start-ups et marques premium"
+  },
+  "design_archetype": {
+    "archetype_id": "ARCHETYPE_5_LUXURY_Y2K_FUSION",
+    "description": "Fusion entre l'énergie nostalgique et futuriste de l'an 2000 (chromes, bulles 3D luisantes, étoiles à 4 branches, stickers) et l'élégance éditoriale d'un magazine de design contemporain (fond ivoire chaud, bordeaux profond, typographie serif théâtrale et sans-serif structurée). Le résultat est joyeux, ultra-personnel, lisible et résolument professionnel.",
+    "anti_patterns_avoided": [
+      "Inter ou Roboto pour les titres majeurs (interdit)",
+      "Mode sombre cyberpunk néon criard ou dégradés violets tech génériques (#7351B7 banni)",
+      "Images étirées, déformées ou rognées de manière aléatoire (ratios d'aspect préservés rigoureusement)",
+      "Alignement centré systématique monotone (asymétrie éditoriale)",
+      "Header 100% transparent illisible lors du défilement"
+    ]
+  },
+  "color_palette": {
+    "base": {
+      "ivory_warm": "#FAF6EF",
+      "ivory_light": "#FFFDF9",
+      "ivory_card": "#F4EEE4",
+      "ivory_border": "#E8DEC8"
+    },
+    "accents": {
+      "dusty_pink": "#D88C9A",
+      "dusty_pink_light": "#F2C2C2",
+      "dusty_pink_soft": "#FAF0EE",
+      "deep_burgundy": "#4A0E17",
+      "deep_burgundy_dark": "#31080F",
+      "burgundy_hover": "#631422"
+    },
+    "neutrals": {
+      "deep_ink": "#1A1215",
+      "charcoal_muted": "#524348",
+      "pearl_gray": "#E2DDD5"
+    },
+    "y2k_specials": {
+      "chrome_silver_gradient": "linear-gradient(135deg, #FFFFFF 0%, #D8D8E0 35%, #F0F0F5 55%, #A8A8B8 85%, #E8E8F0 100%)",
+      "glossy_bubble_glow": "radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95), rgba(216, 140, 154, 0.45) 55%, rgba(74, 14, 23, 0.25) 100%)",
+      "sticker_foil_border": "1px solid rgba(216, 140, 154, 0.35)",
+      "shadow_3d_gloss": "0 12px 32px -4px rgba(74, 14, 23, 0.12), 0 4px 12px -2px rgba(216, 140, 154, 0.18), inset 0 2px 4px rgba(255, 255, 255, 0.8)"
+    }
+  },
+  "typography": {
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap",
+    "display_font": {
+      "family": "'Syne', sans-serif",
+      "usage": "Titres principaux (H1, H2), monogramme, nombres clés et accents Y2K",
+      "weights": ["700", "800"],
+      "letter_spacing": "tracking-tight"
+    },
+    "editorial_serif_font": {
+      "family": "'Playfair Display', serif",
+      "usage": "Mots d'emphase stylisés en italique dans les phrases d'accroche pour casser le rythme froid et insuffler du charme français",
+      "weights": ["600 italic"]
+    },
+    "body_font": {
+      "family": "'Plus Jakarta Sans', sans-serif",
+      "usage": "Corps de texte, navigation, étiquettes, boutons, fiches de cas",
+      "weights": ["400", "500", "600", "700"],
+      "letter_spacing": "tracking-normal"
+    },
+    "scale_hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold font-['Syne'] leading-[1.08] tracking-tight",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold font-['Syne'] leading-[1.15] tracking-tight",
+      "subsection_h3": "text-xl sm:text-2xl font-bold font-['Syne'] leading-snug",
+      "card_h4": "text-lg sm:text-xl font-semibold font-['Plus_Jakarta_Sans']",
+      "body": "text-base leading-relaxed text-[#524348]",
+      "body_small": "text-sm leading-normal text-[#524348]",
+      "badge_overline": "text-xs font-bold uppercase tracking-[0.18em] text-[#4A0E17]"
+    }
+  },
+  "y2k_3d_visual_enhancers": {
+    "svg_logo_mark": {
+      "description": "Monogramme 'CFT' gravé dans une pilule 3D chrome avec une étincelle Y2K à 4 branches (✦) en son centre",
+      "usage": "Favicon du site, logo en tête de navigation, tampon de bas de page",
+      "svg_spec": "<svg viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'><rect width='40' height='40' rx='12' fill='#4A0E17'/><path d='M20 6L22.5 16L32 20L22.5 24L20 34L17.5 24L8 20L17.5 16L20 6Z' fill='#F2C2C2'/><circle cx='20' cy='20' r='3.5' fill='#FAF6EF'/></svg>"
+    },
+    "glossy_3d_decorations": {
+      "floating_bubble": "Boule sphérique en CSS pure avec reflet zénithal blanc, ombre portée douce bordeaux et dégradé rose poudré",
+      "starburst_sparkle": "Étoile à 4 pointes (Y2K Sparkle) animée avec une rotation lente de 360° en 24s",
+      "chrome_tag_pill": "Bordure argentée brillante (1px solid #D8D8E0), fond verre dépoli warm ivory, texte bordeaux profond",
+      "dotted_matrix_grid": "Grille de points discrets (opacity 0.15, couleur #4A0E17, espacement 24px) appliquée sur les sections de transition"
+    }
+  },
+  "navigation_and_footer": {
+    "header": {
+      "position": "fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-6xl",
+      "style": "bg-[#FAF6EF]/85 backdrop-blur-xl border border-[#D88C9A]/30 rounded-full px-6 py-3.5 shadow-[0_8px_30px_rgb(74,14,23,0.06)] flex items-center justify-between",
+      "elements": [
+        "Logo CFT avec étincelle Y2K animée au survol (data-testid='nav-logo')",
+        "Navigation de bureau visible avec 5 liens : Accueil, Projets, À propos, Galerie, Contact (data-testid='nav-links')",
+        "Pastille 'Dispo Stage & Alternance' avec pulsation lumineuse verte/rose (data-testid='nav-availability-badge')",
+        "CTA 'Me contacter' au style pilule bordeaux profond avec effet gloss au survol (data-testid='nav-cta-contact')"
+      ],
+      "mobile": "Menu burger Y2K rétractable sur mobile (390px) avec rideau soyeux dusty pink et animations staggered pour les liens"
+    },
+    "footer": {
+      "style": "bg-[#31080F] text-[#FAF6EF] pt-20 pb-12 px-6 sm:px-12 border-t-2 border-[#D88C9A]/30 relative overflow-hidden",
+      "elements": [
+        "Énorme typographie en filigrane : 'CLÉMENT FAILLET-TURON' à 8vw avec lueur rose poudré",
+        "Rappel des objectifs : 'En quête d'un stage de 5 mois (printemps-été 2025) et d'une alternance de 12 mois (rentrée 2025)'",
+        "Coordonnées directes cliquables (Email, LinkedIn, Téléphone, Paris/Lyon)",
+        "Bouton retour en haut de page avec étincelle chrome",
+        "Crédit et copyright 'Conçu avec passion & audace Y2K par Clément Faillet-Turon © 2025'"
+      ]
+    }
+  },
+  "section_specifications": {
+    "homepage": {
+      "section_order": [
+        "Hero Section Cinétique avec révélation ligne par ligne",
+        "Ruban Éditorial Marquee (Marque, valeurs, compétences)",
+        "Bento Grid : Projet Phare Songes Câlins + Projets Académiques & Chiffres clés",
+        "Pilliers de Compétences (E-commerce, Social Ads, Acquisition, Brand Design)",
+        "Teaser Appel à l'Action & Téléchargement CV"
+      ],
+      "hero_layout": {
+        "visual_structure": "Grille asymétrique 12 colonnes. Gauche (col-span-7) : Surtitre avec badge brillant 'ÉTUDIANT MARKETING DIGITAL & E-COMMERCE', Titre H1 cinétique découpé en 3 lignes masquées, sous-titre éditorial en Playfair Display, double CTA. Droite (col-span-5) : Cadre portrait 3D avec bordure rose dusty, stickers Y2K flottants ('Songes Câlins Founder', 'ROI +310%', 'Shopify Pro'), et étincelle chrome animée.",
+        "french_copy": {
+          "eyebrow": "✦ CLÉMENT FAILLET-TURON — PORTFOLIO 2025",
+          "headline_line_1": "Façonner l'E-commerce",
+          "headline_line_2": "avec audace créative",
+          "headline_line_3": "& rigueur analytique.",
+          "subtitle": "Étudiant en Bachelor 2, fondateur du projet Songes Câlins et passionné par les marques D2C à forte identité visuelle. À la recherche d'un stage de 5 mois et d'une alternance en 3e année.",
+          "cta_primary": "Explorer mes Projets",
+          "cta_secondary": "Télécharger mon CV"
+        }
+      },
+      "editorial_marquee": {
+        "library": "react-fast-marquee",
+        "speed": 35,
+        "style": "bg-[#FAF0EE] border-y border-[#D88C9A]/30 py-4 text-[#4A0E17] font-['Syne'] text-sm tracking-wider uppercase font-bold",
+        "items": [
+          "✦ E-COMMERCE SHOPIFY",
+          "✦ GROWTH & SOCIAL ADS",
+          "✦ BRANDING & DIRECTION ARTISTIQUE",
+          "✦ STRATÉGIE DE CONTENU",
+          "✦ RECHERCHE DE STAGE 5 MOIS",
+          "✦ FONDATION SONGES CÂLINS",
+          "✦ ALTERNANCE 3E ANNÉE"
+        ]
+      },
+      "featured_projects_bento": {
+        "layout": "Grid 12 colonnes avec asymétrie marquée",
+        "items": [
+          {
+            "id": "songes-calins",
+            "span": "col-span-full lg:col-span-8",
+            "title": "Songes Câlins (songescalins.fr)",
+            "category": "Projet Personnel E-commerce & D2C",
+            "description": "Création de A à Z d'une marque de pyjamas et homewear en soie : naming, identité de marque Y2K raffinée, boutique Shopify optimisée conversion, campagnes Meta Ads et shooting éditorial.",
+            "metrics": ["+3.2x ROAS Meta Ads", "Conversion 2.8%", "Shopify & Klaviyo"]
+          },
+          {
+            "id": "stat-stage",
+            "span": "col-span-full sm:col-span-6 lg:col-span-4",
+            "type": "metric_card",
+            "title": "Disponibilité Immédiate",
+            "value": "5 Mois",
+            "subtitle": "Stage temps plein (Avril - Août) puis Alternance 3e année (Rythme école/entreprise)"
+          },
+          {
+            "id": "project-atelier-botanique",
+            "span": "col-span-full sm:col-span-6 lg:col-span-5",
+            "title": "L'Atelier Botanique",
+            "category": "Projet Académique — Stratégie Omnicanale",
+            "description": "Refonte du parcours client e-commerce et plan média digital pour une maison de thés bio haut de gamme."
+          },
+          {
+            "id": "project-kapsule-y2k",
+            "span": "col-span-full lg:col-span-7",
+            "title": "Campagne Social Ads 'Kapsule Y2K'",
+            "category": "Acquisition & Création de Contenu",
+            "description": "Création de 12 hooks vidéo TikTok & Reels, landing page dédiée et modélisation des funnels d'acquisition pour une D2C streetwear."
+          }
+        ]
+      }
+    },
+    "about_page": {
+      "hero_narrative": "Le croisement entre fibre entrepreneuriale, sensibilité esthétique et obsession du ROI.",
+      "sections": [
+        {
+          "title": "Mon Parcours",
+          "content": "Actuellement en 2e année de Bachelor Marketing Digital et E-commerce Management, j'ai choisi de ne pas attendre la fin de mes études pour entreprendre. Avec Songes Câlins, j'ai expérimenté sur le terrain le sourcing, le storytelling de marque, la logistique et l'acquisition payante."
+        },
+        {
+          "title": "Stack & Outils Maîtrisés",
+          "categories": [
+            {
+              "name": "E-commerce & CRM",
+              "tools": ["Shopify / Liquid basics", "Klaviyo", "Google Analytics 4", "Stripe"]
+            },
+            {
+              "name": "Acquisition & Social",
+              "tools": ["Meta Ads Manager", "TikTok Ads", "Canva Pro", "CapCut / Montage vidéo"]
+            },
+            {
+              "name": "Design & Stratégie",
+              "tools": ["Figma", "Notion", "Veille concurrentielle", "Copywriting persuasif"]
+            }
+          ]
+        },
+        {
+          "title": "Mes 3 Piliers de Travail",
+          "pillars": [
+            {"title": "L'esthétique sert la conversion", "desc": "Une boutique magnifique qui ne convertit pas est inutile. Chaque détail visuel doit rassurer et guider l'utilisateur."},
+            {"title": "Tester vite, itérer en continu", "desc": "Analyser les métriques, éliminer les créatives sous-performantes et doubler la mise sur ce qui résonne avec l'audience."},
+            {"title": "L'authenticité de marque", "desc": "Créer une relation émotionnelle durable entre le client et la marque grâce à un univers mémorable."}
+          ]
+        }
+      ]
+    },
+    "projects_index_and_detail": {
+      "filter_tabs": ["Tous les projets", "E-commerce & D2C", "Social Ads & Acquisition", "Direction Artistique", "Stratégie de Marque"],
+      "case_study_structure": {
+        "header": "Titre du projet, client/cadre (personnel ou académique), dates, rôles assumés, tag catégorie",
+        "overview": "Contexte initial et problématique métier",
+        "objectives": "3 objectifs précis (ex: Acquisition, Taux de conversion, Identité visuelle)",
+        "strategy": "Stratégie déployée (funnel, personas, angle éditorial)",
+        "execution": "Mise en œuvre concrète étape par étape (Shopify, assets créatifs, campagnes)",
+        "results_kpis": "Tableau de bord de résultats chiffrés avec badges de succès",
+        "learnings": "Ce que ce projet a forgé dans mes compétences de futur diplômé",
+        "gallery": "Diaporama d'écrans haute fidélité avec bordures délicates et zoom soigné"
+      }
+    },
+    "visual_gallery": {
+      "concept": "Le 'Moodboard Vivant' de Clément — sélection d'explorations graphiques, de mockups de packaging, de bannières social ads et d'expérimentations 3D Y2K",
+      "layout": "Mosaïque Masonry asymétrique avec stickers interactifs au survol et zoom modal lightbox sans déformation",
+      "interactive_features": [
+        "Filtre par type : 'Packaging', 'Social Ads', '3D & Y2K', 'Identité Visuelle'",
+        "Compteur de likes micro-interactif sur chaque visuel",
+        "Modale d'affichage grand écran plein format avec métadonnées de création"
+      ]
+    },
+    "contact_page": {
+      "headline": "Prêt à propulser vos projets e-commerce et digitaux ?",
+      "subheadline": "À la recherche d'un stage formateur de 5 mois et d'une alternance engageante pour ma 3e année. Échangeons autour d'un café ou en visio !",
+      "form_fields": [
+        {"name": "nom_complet", "label": "Votre Nom / Entreprise", "type": "text", "required": true},
+        {"name": "email", "label": "Adresse Email Professionnelle", "type": "email", "required": true},
+        {"name": "type_opportunite", "label": "Type d'opportunité", "type": "select", "options": ["Stage 5 mois (Avril - Août)", "Alternance 3e année", "Projet Freelance / Mission", "Échange informel / Réseau"]},
+        {"name": "message", "label": "Détails du projet ou du poste", "type": "textarea", "required": true}
+      ],
+      "contact_direct_badges": [
+        {"label": "Email direct", "value": "clement.faillet.turon@email.com", "action": "mailto"},
+        {"label": "LinkedIn", "value": "linkedin.com/in/clement-faillet-turon", "action": "external_url"},
+        {"label": "Localisation", "value": "Paris & Lyon — Mobilité France entière"}
+      ],
+      "response_time_badge": "⚡ Réponse garantie sous 24h ouvrées"
+    }
+  },
+  "motion_and_interaction_specs": {
+    "smooth_scroll": {
+      "engine": "lenis",
+      "settings": {
+        "duration": 1.2,
+        "easing": "easeInOutQuart",
+        "orientation": "vertical",
+        "gestureOrientation": "vertical",
+        "smoothWheel": true
+      }
+    },
+    "hero_masked_reveal": {
+      "library": "framer-motion",
+      "animation": {
+        "initial": { "y": "110%", "opacity": 0, "clipPath": "inset(0 0 100% 0)" },
+        "animate": { "y": "0%", "opacity": 1, "clipPath": "inset(0 0 0% 0)" },
+        "transition": { "duration": 0.95, "ease": [0.16, 1, 0.3, 1], "staggerChildren": 0.18 }
+      }
+    },
+    "hover_effects": {
+      "cards": "transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease; hover:-translate-y-1.5 hover:shadow-[0_16px_36px_rgba(74,14,23,0.12)]",
+      "buttons": "transition: all 0.25s ease; hover:scale-[1.02] active:scale-[0.98]",
+      "stickers": "hover:rotate-6 hover:scale-110 cursor-pointer transition-transform duration-200"
+    }
+  },
+  "image_urls": {
+    "hero_portrait": {
+      "url": "https://images.unsplash.com/photo-1517256673644-36ad11246d21?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxmcmVuY2glMjBjcmVhdGl2ZSUyMHN0dWRlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3OTcxMDU1NTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Portrait dynamique et créatif d'un jeune étudiant, atmosphère urbaine contemporaine et lunettes tendance",
+      "category": "Hero Section & Présentation Personnelle"
+    },
+    "songes_calins_featured": {
+      "url": "https://images.unsplash.com/photo-1766056278825-55168658f120?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHw0fHxzaWxrJTIwc2xlZXB3ZWFyJTIwcGFqYW1hcyUyMGx1eHVyeXxlbnwwfHx8fDE3OTcxMDU1NTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Ensemble de pyjama en soie lavande haut de gamme, univers doux et poétique pour le projet Songes Câlins",
+      "category": "Projets - E-commerce Songes Câlins"
+    },
+    "songes_calins_lifestyle": {
+      "url": "https://images.unsplash.com/photo-1766056278842-b754f1e093c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwyfHxzaWxrJTIwc2xlZXB3ZWFyJTIwcGFqYW1hcyUyMGx1eHVyeXxlbnwwfHx8fDE3OTcxMDU1NTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Shooting éditorial intérieur chambre lumineuse avec vêtement d'intérieur de luxe",
+      "category": "Case Study Songes Câlins - Shooting & Lookbook"
+    },
+    "branding_and_packaging": {
+      "url": "https://images.unsplash.com/photo-1520764588094-8fc067746a8e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxicmFuZGluZyUyMG1vY2t1cCUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3OTcxMDU1NjF8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Flat-lay épuré et sophistiqué de papeterie et charte graphique de marque",
+      "category": "Visual Gallery & Brand Identity Mockups"
+    },
+    "digital_ui_mobile": {
+      "url": "https://images.unsplash.com/photo-1784407097298-759eb54e8aeb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHw0fHxicmFuZGluZyUyMG1vY2t1cCUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3OTcxMDU1NjF8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Mockup smartphone élégant présentant une interface utilisateur contemporaine",
+      "category": "Projets & Galerie - Mobile E-commerce UX"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Créer une architecture multi-pages fluide avec React Router (v7) pour: Accueil ('/'), Projets ('/projets'), Détail de Cas d'étude ('/projets/:id'), À propos ('/a-propos'), Galerie Visuelle ('/galerie') et Contact ('/contact').",
+    "Conserver impérativement la palette 'Warm Ivory (#FAF6EF)' comme fond de base apaisant, avec accents 'Dusty Pink (#D88C9A / #F2C2C2)' et 'Deep Burgundy (#4A0E17)' pour le contraste chic et éditorial.",
+    "Intégrer les éléments décoratifs 3D Y2K en pur CSS/SVG (bulles irisées, étoiles étincelantes ✦, badges pilules métalliques, badges rotatifs) sans ralentir le rendu.",
+    "Utiliser Lenis pour un défilement ultra-fluide 'momentum' et Framer Motion pour les révélations de texte ligne par ligne du hero ainsi que les apparitions douces des sections.",
+    "Pour le marquee éditorial, utiliser react-fast-marquee avec espacement généreux et rythme lent et raffiné.",
+    "Veiller à ce que TOUS les boutons, liens, onglets de filtres, champs de formulaire et modales possèdent des attributs data-testid clairs (kebab-case).",
+    "Optimiser l'affichage mobile 390px (iPhone standard) : la grille du hero doit s'empiler élégamment en une colonne sans débordement horizontal ni texte tronqué."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": {
+    "accessibility": "Assurer un contraste texte/fond conforme aux normes WCAG AA / APCA, en particulier pour le texte bordeaux sur ivoire chaud.",
+    "aspect_ratio": "Toujours appliquer 'object-cover' ou 'object-contain' dans des conteneurs à ratio fixe (ex: aspect-[4/3] ou aspect-[16/9]) pour empêcher toute déformation des images.",
+    "buttons": "Style bouton pilule arrondi (rounded-full) avec micro-animations au hover (léger lift) et au clic (active:scale-95).",
+    "notifications": "Utiliser 'sonner' pour les notifications de confirmation d'envoi du formulaire de contact et de copie d'email.",
+    "no_emoji_icons": "Utiliser les icônes vectorielles Lucide React (Sparkles, ArrowUpRight, CheckCircle, Mail, Phone, Download, ExternalLink, etc.) et proscrire les émojis d'IA génériques."
+  }
+}

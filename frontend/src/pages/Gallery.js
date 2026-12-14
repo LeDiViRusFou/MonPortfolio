@@ -58,7 +58,7 @@ export default function Gallery() {
                         {t("Mes visuels,")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">{t("sans filtre")}</span>.
                     </h1>
                     <p className="mt-5 max-w-2xl text-base leading-relaxed text-smoke">
-                        {t("Mes créations perso, les planches de mes projets d'école et des expérimentations — Songes Câlins a sa propre vitrine dans le site. Cliquez pour agrandir.")}
+                        {t("Mes créations perso, les planches de mes projets d'école et des expérimentations. Songes Câlins a sa propre vitrine dans le site. Cliquez pour agrandir.")}
                     </p>
                 </Reveal>
 

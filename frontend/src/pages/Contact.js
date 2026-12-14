@@ -33,7 +33,7 @@ export default function Contact() {
     };
 
     const direct = [
-        { icon: Mail, label: "E-mail", value: PROFILE.contact.email || "[votre e-mail — à compléter]", href: PROFILE.contact.email ? `mailto:${PROFILE.contact.email}` : null, testid: "contact-direct-email" },
+        { icon: Mail, label: "E-mail", value: PROFILE.contact.email || "[votre e-mail à compléter]", href: PROFILE.contact.email ? `mailto:${PROFILE.contact.email}` : null, testid: "contact-direct-email" },
         { icon: Phone, label: "Téléphone", value: PROFILE.contact.phone || "[à compléter]", href: PROFILE.contact.phone ? `tel:${PROFILE.contact.phoneHref}` : null, testid: "contact-direct-phone" },
         { icon: ExternalLink, label: "LinkedIn", value: PROFILE.contact.linkedin ? "linkedin.com/in/clement-faillet-turon" : "[à compléter]", href: PROFILE.contact.linkedin, testid: "contact-direct-linkedin" },
         { icon: MapPin, label: "Localisation", value: PROFILE.contact.location, href: null, testid: "contact-direct-location" },
@@ -53,7 +53,7 @@ export default function Contact() {
                             {t("Écrivez-moi,")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">{t("vraiment")}</span>.
                         </h1>
                         <p className="mt-5 text-base leading-relaxed text-smoke">
-                            {t("Pour un stage de cinq mois, une alternance en 3e année — ou juste pour parler e-commerce autour d'un café. Le formulaire arrive directement chez moi, je réponds à tout.")}
+                            {t("Pour un stage de cinq mois, une alternance en 3e année ou juste pour parler e-commerce autour d'un café. Le formulaire arrive directement chez moi, je réponds à tout.")}
                         </p>
                     </Reveal>
                     <Reveal delay={0.15} className="mt-10 space-y-4">
@@ -107,7 +107,7 @@ export default function Contact() {
                                     minLength={2}
                                     value={form.name}
                                     onChange={set("name")}
-                                    placeholder="Marie Dupont — Agence Exemple"
+                                    placeholder="Marie Dupont (Agence Exemple)"
                                     className="mt-2 w-full rounded-2xl border border-ivory-border bg-ivory px-4 py-3.5 text-sm text-ink outline-none transition-colors placeholder:text-smoke/50 focus:border-blush"
                                 />
                             </label>
@@ -161,7 +161,7 @@ export default function Contact() {
                             {sending ? t("Envoi en cours…") : t("Envoyer le message")} <Send size={15} />
                         </button>
                         <p className="mt-4 text-xs leading-relaxed text-smoke">
-                            {t("Vos coordonnées ne servent qu'à vous répondre — jamais partagées, jamais revendues.")}
+                            {t("Vos coordonnées ne servent qu'à vous répondre. Elles ne sont ni partagées ni revendues.")}
                         </p>
                     </form>
                 </Reveal>

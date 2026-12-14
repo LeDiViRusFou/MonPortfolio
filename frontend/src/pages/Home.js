@@ -22,7 +22,7 @@ function Hero() {
                     <Reveal>
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
                             <Sparkle size={12} className="text-blush" />
-                            Clément Faillet-Turon — {PROFILE.title}
+                            Clément Faillet-Turon, {PROFILE.title}
                         </p>
                     </Reveal>
                     <h1
@@ -118,13 +118,13 @@ function SongesFeature() {
                                     Songes <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">Câlins</span>
                                 </h2>
                                 <p className="mt-5 text-base leading-relaxed text-smoke">
-                                    {t("Ma boutique en ligne de veilleuses pour bébés et enfants : lapin, licorne ou tortue, un petit compagnon lumineux qui prend place dans le rituel du soir. Je l'ai construite de A à Z — du choix des modèles au service client.")}
+                                    {t("Ma boutique en ligne de veilleuses pour bébés et enfants : lapin, licorne ou tortue, un petit compagnon lumineux qui prend place dans le rituel du soir. Je l'ai construite de A à Z, du choix des modèles au service client.")}
                                 </p>
                                 <ul className="mt-7 space-y-3.5">
                                     {[
                                         "Une boutique Shopify complète : fiches produits, avis parents, guide de choix",
                                         "Un ton tendre et rassurant, pensé pour les parents au moment du coucher",
-                                        "Le journal, la FAQ, les retours accompagnés — tous les détails qui rassurent",
+                                        "Le journal, la FAQ, les retours accompagnés : des détails qui rassurent",
                                         "Des prix clairs, dès 22,99 €",
                                     ].map((item, i) => (
                                         <li key={i} className="flex items-start gap-3 text-sm leading-relaxed text-smoke">
@@ -246,7 +246,7 @@ function FinalCta() {
                             {t("Un stage, une alternance, ou juste envie d'échanger ?")}
                         </h2>
                         <p className="mx-auto mt-4 max-w-xl text-bone/70">
-                            {t("Écrivez-moi en deux minutes — je réponds à tout, sérieusement.")}
+                            {t("Écrivez-moi en deux minutes. Je réponds à chaque message.")}
                         </p>
                         <Link
                             to="/contact"

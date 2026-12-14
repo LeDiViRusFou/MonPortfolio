@@ -2,7 +2,7 @@
 export const EN_OVERRIDES = {
     PROFILE: {
         role: "Second-year Bachelor student in Digital Marketing & E-commerce Management",
-        titleLong: "Brand & Content Strategist — brand, e-commerce, photo & video",
+        titleLong: "Brand & Content Strategist: brand, e-commerce, photo & video",
         heroLines: [
             { text: "Digital, made with", serif: false },
             { text: "tenderness", serif: true },
@@ -16,28 +16,28 @@ export const EN_OVERRIDES = {
         ],
         about: [
             "I'm a second-year Bachelor student in Digital Marketing & E-commerce Management at Clermont SB. What I love about this field is that you don't choose between creativity and numbers: you need both, at the same time.",
-            "I call myself a Brand & Content Strategist because that's what I actually do: build a brand end to end. With Songes Câlins, my night-light store, I run the website, the identity and acquisition (SEO, Google Ads, YouTube). At Inside Urban, I created the shop's Instagram photos and videos. And behind the lens, photography remains my passion — framing and composition first.",
-            "At school, I work on real topics — brand strategy, UX, finance, data — with two experiences abroad: a study exchange in Dublin and a summer school in Portugal, entirely in English. Next up? A 5-month internship from April 1 to August 30, then a work-study placement for my third year, in a team that wants people to bring ideas.",
+            "I call myself a Brand & Content Strategist because that's what I actually do: build a brand end to end. With Songes Câlins, my night-light store, I run the website, the identity and acquisition (SEO, Google Ads, YouTube). At Inside Urban, I created the shop's Instagram photos and videos. And behind the lens, photography remains my passion, especially framing and composition.",
+            "At school, I work on real topics, including brand strategy, UX, finance and data, with two experiences abroad: a study exchange in Dublin and a summer school in Portugal, entirely in English. Next up? A 5-month internship from April 1 to August 30, then a work-study placement for my third year, in a team that wants people to bring ideas.",
         ],
         contact: { location: "Clermont-Ferrand", mobility: "Clermont-Ferrand area, Paris, Biarritz, Bordeaux · driving licence and own car" },
-        marquee: ["Songes Câlins", "Shopify e-commerce", "Digital marketing", "Communication strategy", "UX & personas", "Data analysis", "Photo & video", "Internship — 5 months", "Third-year work-study"],
+        marquee: ["Songes Câlins", "Shopify e-commerce", "Digital marketing", "Communication strategy", "UX & personas", "Data analysis", "Photo & video", "Internship: 5 months", "Third-year work-study"],
         timeline: [
             { when: "Since May 2026", what: "Founder of Songes Câlins", where: "E-commerce · Clermont-Ferrand" },
-            { when: "June – Aug. 2026", what: "Sales associate & community manager at Inside Urban", where: "Instagram photos and videos · +200% average interactions per post" },
-            { when: "Oct. – Nov. 2026", what: "Summer school at Nova School of Business and Economics", where: "Carcavelos, Portugal · marketing, finance, accounting, AI, mindfulness — 100% in English" },
+            { when: "June to Aug. 2026", what: "Sales associate & community manager at Inside Urban", where: "Instagram photos and videos · +200% average interactions per post" },
+            { when: "Oct. to Nov. 2026", what: "Summer school at Nova School of Business and Economics", where: "Carcavelos, Portugal · marketing, finance, accounting, AI, mindfulness. All classes were in English" },
             { when: "May 2026", what: "Study exchange at Dublin School of Business", where: "Dublin, Ireland" },
             { when: "Since Sept. 2025", what: "Bachelor in Digital Marketing & E-Commerce Management", where: "Clermont SB · Clermont-Ferrand" },
-            { when: "2024 – 2025", what: "BUT Computer Science (1st year)", where: "IUT Clermont · basics of HTML/CSS and programming" },
+            { when: "2024 to 2025", what: "BUT Computer Science (1st year)", where: "IUT Clermont · basics of HTML/CSS and programming" },
         ],
         extras: [
             { label: "Languages", value: "English B2" },
-            { label: "Certification", value: "HubSpot — Inbound and content marketing" },
+            { label: "Certification", value: "HubSpot: Inbound and content marketing" },
             { label: "Soft skills", value: "Entrepreneurial mindset, proactive, agile" },
             { label: "Interests", value: "Mountains, calisthenics, photography: keeping a memory, creating visuals from my surroundings" },
         ],
     },
     FEATURED_VIDEO: {
-        title: "Côté Formations — the project video",
+        title: "Côté Formations: the project video",
         text: "During a one-week bootcamp, we shot and edited Reels, TikToks and YouTube Shorts to make Côté Formations' “16-18” section known to high-school students.",
         impact: [
             { label: "views" },
@@ -53,7 +53,7 @@ export const EN_OVERRIDES = {
     ],
     PROJECT_FILTERS: [{ label: "All projects" }, { label: "E-commerce" }, { label: "Marketing & strategy" }, { label: "UX" }, { label: "Finance & data" }],
     GALLERY_GROUPS: {
-        perso: { title: "Photo & personal work", note: "My photos and visual experiments — including the Instagram visuals made for Inside Urban." },
+        perso: { title: "Photo & personal work", note: "My photos and visual experiments, including the Instagram visuals made for Inside Urban." },
         holy: { note: "Pitch slides: market, personas and campaign." },
         "san-telmo": { note: "Excerpts from the UX file: method, persona and mock-ups." },
         zesthetic: { note: "Personas, blog, website mock-up and social-media plan for a fashion brand made from recycled fruit juice." },
@@ -64,7 +64,7 @@ export const EN_OVERRIDES = {
             country: "Ireland",
             when: "May 2026",
             text: [
-                "A month of study at Dublin Business School, in English from morning to night. The classes, yes — but also everything around them: live music in the pubs, colourful streets, cliffs just outside the city.",
+                "A month of study at Dublin Business School, in English from morning to night. The classes, yes, but also everything around them: live music in the pubs, colourful streets, cliffs just outside the city.",
                 "I loved Irish culture: warm people, a city where it's easy to talk to strangers, and a real tech energy, with a visit to LinkedIn's offices.",
             ],
             photos: [
@@ -78,8 +78,8 @@ export const EN_OVERRIDES = {
         },
         portugal: {
             city: "Lisbon",
-            school: "Summer school — Nova School of Business and Economics",
-            when: "October – November 2026",
+            school: "Summer school: Nova School of Business and Economics",
+            when: "October to November 2026",
             text: [
                 "Two months of summer school at Nova SBE, in Carcavelos, entirely in English. On the programme: marketing, but also accounting, finance, marketing and AI, mindfulness, English… That's where our HOLY project was born, defended in front of the class in ten minutes and five slides.",
                 "Between classes: Lisbon and its cobbled streets, the Padrão dos Descobrimentos, Pena Palace in Sintra and the ocean right next to campus. I loved the Portuguese way of life and how people take their time.",
@@ -98,12 +98,12 @@ export const EN_OVERRIDES = {
         "songes-calins": {
             kicker: "E-commerce · Personal project",
             tagline: "My online store of night lights for babies and children, built from scratch.",
-            meta: [{ label: "Context", value: "Personal project — since May 2026" }, { label: "Role", value: "Founder & e-commerce manager" }, { label: "Where" }],
-            intro: ["Songes Câlins is my most personal project: an online store of night lights for babies and children, launched in May 2026. Bunny, unicorn or turtle — each one is a little glowing companion for the bedtime ritual. I run everything: the store, the brand identity and customer acquisition."],
+            meta: [{ label: "Context", value: "Personal project: since May 2026" }, { label: "Role", value: "Founder & e-commerce manager" }, { label: "Where" }],
+            intro: ["Songes Câlins is my most personal project: an online store of night lights for babies and children, launched in May 2026. Bunny, unicorn or turtle: each one is a little glowing companion for the bedtime ritual. I run everything: the store, the brand identity and customer acquisition."],
             doing: {
                 title: "What I did",
                 items: [
-                    "Product selection: soft silicone, LED, rechargeable or battery — every product page details power, battery life and settings",
+                    "Product selection: soft silicone, LED, rechargeable or battery. Every product page details power, battery life and settings",
                     "The Shopify store: clear product pages, parent reviews, a “Choose my night light” guide, FAQ, delivery and supported returns",
                     "The brand voice: tender and reassuring, because we talk to parents at bedtime",
                     "Multichannel acquisition: SEO, Google Ads and YouTube, then conversion funnel optimisation",
@@ -118,13 +118,13 @@ export const EN_OVERRIDES = {
             kicker: "Marketing & strategy · Academic",
             tagline: "Let people taste HOLY before they pay: a market-entry strategy for France.",
             quote: {
-                role: "Lecturer at Nova SBE — Marketing & Digital Communication Strategy course",
+                role: "Lecturer at Nova SBE: Marketing & Digital Communication Strategy course",
                 date: "November 30, 2026",
-                context: "Our lecturer in Portugal wrote about our team's idea — letting people taste HOLY on campus — in a LinkedIn post:",
+                context: "Our lecturer in Portugal wrote about our team's idea of letting people taste HOLY on campus in a LinkedIn post:",
                 translation: "",
                 cta: "Read the post on LinkedIn",
             },
-            meta: [{ label: "Context", value: "Academic project — ESC Clermont, Marketing & Digital Communication Strategy" }, { label: "Team" }, { label: "Date", value: "November 2026" }],
+            meta: [{ label: "Context", value: "Academic project: ESC Clermont, Marketing & Digital Communication Strategy" }, { label: "Team" }, { label: "Date", value: "November 2026" }],
             intro: ["HOLY is a Berlin brand of sugar-free powdered drinks. With Erwan, Louise and Rayan, we built a full plan for its launch in France. The real obstacle isn't taste: it's a tub at around €40 before you've even tried it. Our answer is called HOLY Pass."],
             doing: {
                 title: "What we proposed",
@@ -132,7 +132,7 @@ export const EN_OVERRIDES = {
                     "A diagnosis of the French sugary and sugar-free drinks market, and of HOLY's position (2.5M+ customers reported, mostly online)",
                     "Two documented, sourced personas: Léa, a student who wants less sugar without gambling €40, and Hugo, a young professional who plays video games at night",
                     "HOLY Pass: an app with a “Flavour Match” recommending three flavours, a free tasting on campus, then a monthly plan or a tub",
-                    "The “Find your flavour” campaign: see, match, try, join, stay — every channel leads to the Pass, with one simple message: “Your flavour. No sugar. No risk.”",
+                    "The “Find your flavour” campaign: see, match, try, join, stay. Every channel leads to the Pass, with one simple message: “Your flavour. No sugar. No risk.”",
                 ],
             },
             facts: [{ label: "per drink, versus €1.50 to €3 a can" }, { label: "customer-journey stages reworked (see → stay)" }, { value: "€780M", label: "French energy-drink market in 2025" }],
@@ -142,7 +142,7 @@ export const EN_OVERRIDES = {
         "cote-formations": {
             kicker: "Marketing & strategy · Academic",
             tagline: "Making 16-18 year-olds want to read a career-guidance portal.",
-            meta: [{ label: "Context", value: "One-week bootcamp — 360° project, Bachelor year 1" }, { label: "Team" }, { label: "Date", value: "April 8 – 24" }],
+            meta: [{ label: "Context", value: "One-week bootcamp: 360° project, Bachelor year 1" }, { label: "Team" }, { label: "Date", value: "April 8 to 24" }],
             intro: ["With Ambre and Erwan, we worked on the awareness of the “16-18” section of Côté Formations, a regional career-guidance portal. Our diagnosis: a giant directory where you get lost, a rather administrative image… and yet real value in local information."],
             doing: {
                 title: "What we delivered",
@@ -155,14 +155,14 @@ export const EN_OVERRIDES = {
                 ],
             },
             facts: [{ label: "views on the published videos" }, { label: "likes, and the best retention rate of all projects presented" }, { label: "in the class, with 17/20" }],
-            learnings: "I learned to turn a “serious” topic into content high-school students actually want to watch — and to work fast, in a team of three.",
+            learnings: "I learned to turn a “serious” topic into content high-school students actually want to watch, and to work fast, in a team of three.",
             links: [{ label: "Watch the project video" }, { label: "The full presentation (PDF)" }],
         },
         "san-telmo": {
             kicker: "UX · Academic",
             tagline: "124 answers, one persona, a customer journey and hand-drawn mock-ups.",
-            meta: [{ label: "Context", value: "Academic project — UX/UI design" }, { label: "Team" }, { label: "Date", value: "February" }],
-            intro: ["With Ambre, we ran a full UX study for San Telmo, an empanada restaurant. Our rule: no intuition without proof. First a survey, then interviews, and only then the mock-ups — drawn by hand before building the site."],
+            meta: [{ label: "Context", value: "Academic project: UX/UI design" }, { label: "Team" }, { label: "Date", value: "February" }],
+            intro: ["With Ambre, we ran a full UX study for San Telmo, an empanada restaurant. Our rule: no intuition without proof. First a survey, then interviews, and only then the mock-ups, drawn by hand before building the site."],
             doing: {
                 title: "Our method, step by step",
                 items: [
@@ -180,8 +180,8 @@ export const EN_OVERRIDES = {
         zesthetic: {
             kicker: "Marketing & strategy · Academic",
             tagline: "Clothes made from dried fruit juice: defining who an upcycled fashion brand speaks to.",
-            meta: [{ label: "Context", value: "Academic project — marketing" }, { label: "Team" }, { label: "Date", value: "Common thread of the first marketing classes — 2025-2026" }],
-            intro: ["Zesthetic is a brand of clothing and accessories made from dried fruit juice: waste from the juice industry, collected and turned into material. We defined the people who could become real customers — and what they really expect from a responsible brand."],
+            meta: [{ label: "Context", value: "Academic project: marketing" }, { label: "Team" }, { label: "Date", value: "Common thread of the first marketing classes: 2025-2026" }],
+            intro: ["Zesthetic is a brand of clothing and accessories made from dried fruit juice: waste from the juice industry, collected and turned into material. We defined the people who could become real customers and what they really expect from a responsible brand."],
             doing: {
                 title: "What we did",
                 items: [
@@ -200,15 +200,15 @@ export const EN_OVERRIDES = {
         "craft-farmacy": {
             kicker: "Finance & data · Academic",
             tagline: "Should a second farm-to-table restaurant open in Waterloo? Deciding with numbers.",
-            meta: [{ label: "Context", value: "Academic project — budgeting & financial performance management" }, { label: "Team" }, { label: "Date", value: "November" }],
+            meta: [{ label: "Context", value: "Academic project: budgeting & financial performance management" }, { label: "Team" }, { label: "Date", value: "November" }],
             intro: ["A real finance case: a farm-to-table restaurant group considers a second restaurant in Waterloo, Canada. With Louise, Rayan, Erwan and Ambre, we built the full budget and stress-tested the decision."],
             doing: {
                 title: "Our work",
                 items: [
-                    "The initial investment budget: CAD 501,000, fully funded by CAD 650,000 of equity — no loan, no interest",
+                    "The initial investment budget: CAD 501,000, fully funded by CAD 650,000 of equity, with no loan or interest",
                     "The three-year forecast income statement and depreciation, with prudent assumptions",
                     "Margin of safety, cumulative cash and provisions: knowing when the project becomes risky",
-                    "Our recommendation: expand, London preferred and Waterloo viable — with CAD 30,000 a year of digital marketing",
+                    "Our recommendation: expand, London preferred and Waterloo viable, with CAD 30,000 a year of digital marketing",
                 ],
             },
             facts: [{ value: "CAD 501,000", label: "initial investment" }, { value: "+CAD 105,370", label: "net income from year 2 (Waterloo scenario)" }, { label: "loans: 100% equity" }],
@@ -218,8 +218,8 @@ export const EN_OVERRIDES = {
         happyness: {
             kicker: "Finance & data · Academic",
             tagline: "156 countries, a happiness score, six indicators: what do the numbers really say?",
-            meta: [{ label: "Context", value: "Academic project — statistics in Excel" }, { label: "Date", value: "November" }],
-            intro: ["A statistics project on the 2019 World Happiness Report: 156 countries, a 0-10 happiness score and six indicators — GDP per capita, social support, healthy life expectancy, freedom, generosity and perceived corruption."],
+            meta: [{ label: "Context", value: "Academic project: statistics in Excel" }, { label: "Date", value: "November" }],
+            intro: ["A statistics project on the 2019 World Happiness Report: 156 countries, a 0-10 happiness score and six indicators: GDP per capita, social support, healthy life expectancy, freedom, generosity and perceived corruption."],
             doing: {
                 title: "What we analysed",
                 items: [
@@ -235,7 +235,7 @@ export const EN_OVERRIDES = {
         "bitcoin-eth": {
             kicker: "Finance & data · Academic",
             tagline: "Tracking and comparing bitcoin and ether prices in Excel.",
-            meta: [{ label: "Context", value: "Academic project — data analysis" }, { label: "Date", value: "January 2026" }],
+            meta: [{ label: "Context", value: "Academic project: data analysis" }, { label: "Date", value: "January 2026" }],
             intro: ["An Excel analysis of bitcoin and ether prices: tracking two assets, comparing their changes and presenting the figures clearly."],
             doing: { title: "What the file contains", items: ["Tracking BTC and ETH prices in an Excel workbook", "Comparison charts between the two assets"] },
             facts: [{ label: "assets tracked: bitcoin & ether" }],

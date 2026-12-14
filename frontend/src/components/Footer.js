@@ -27,7 +27,7 @@ export default function Footer() {
                     <Sparkle size={13} /> {t("Discutons")}
                 </p>
                 <h2 className="mt-4 max-w-3xl font-display text-2xl font-bold leading-tight sm:text-3xl">
-                    {t("Un stage de 5 mois, une alternance — ou juste un café pour parler e-commerce ?")}
+                    {t("Un stage de 5 mois, une alternance ou juste un café pour parler e-commerce ?")}
                 </h2>
                 <div className="mt-8 flex flex-wrap gap-3">
                     <Link
@@ -95,7 +95,7 @@ export default function Footer() {
                             data-testid="footer-songes-link"
                             className="link-underline mt-4 inline-block text-sm text-bone/90"
                         >
-                            Songes Câlins — songescalins.fr
+                            Songes Câlins (songescalins.fr)
                         </a>
                         <p className="mt-3 text-sm leading-relaxed text-bone/60">
                             {t("Des veilleuses pleines de tendresse pour les rituels du soir des bébés et enfants.")}
@@ -111,7 +111,7 @@ export default function Footer() {
                 </div>
 
                 <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-blush/20 pt-6 text-xs text-bone/60">
-                    <p>© {new Date().getFullYear()} Clément Faillet-Turon {t("— conçu avec passion.")}</p>
+                    <p>© {new Date().getFullYear()} Clément Faillet-Turon. {t("Conçu avec passion.")}</p>
                     <button
                         data-testid="footer-back-to-top"
                         onClick={toTop}

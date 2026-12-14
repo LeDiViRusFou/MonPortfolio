@@ -12,7 +12,7 @@ const COPY = {
         title: (c) => (c ? `Pourquoi moi, pour ${c} ?` : "Pourquoi moi ?"),
         hello: (c) => (c ? `Bonjour l'équipe ${c},` : "Bonjour,"),
         intro: (r) =>
-            `Je m'appelle Clément Faillet--Turon, étudiant en 2e année de Bachelor Marketing Digital & E-commerce Management à Clermont SB. Je vous écris pour ${r || "un stage de 5 mois, du 1er avril au 30 août, puis une alternance pour ma 3e année"}. Plutôt qu'une lettre classique, voici trois raisons concrètes — avec les preuves qui vont avec.`,
+            `Je m'appelle Clément Faillet-Turon, étudiant en 2e année de Bachelor Marketing Digital & E-commerce Management à Clermont SB. Je vous écris pour ${r || "un stage de 5 mois, du 1er avril au 30 août, puis une alternance pour ma 3e année"}. Plutôt qu'une lettre classique, voici trois raisons concrètes, illustrées par mes projets.`,
         reasons: [
             { title: "J'ai déjà fait tourner une boutique en ligne", text: "Avec Songes Câlins, ma boutique de veilleuses lancée en mai 2026, je gère tout : le site Shopify, l'identité de marque et l'acquisition (SEO, Google Ads, YouTube).", proof: "2 700 visites et 300 € de chiffre d'affaires sur les deux premiers mois.", to: "/projets/songes-calins" },
             { title: "Je crée du contenu qui se regarde", text: "La photo et la vidéo sont ma passion. Chez Inside Urban, j'ai réalisé les photos et vidéos Instagram de la boutique ; pour Côté Formations, nous avons tourné des Reels, des TikTok et des YouTube Shorts.", proof: "+200 % d'interactions par publication en moyenne chez Inside Urban ; 4 000 vues et 1er de la classe (17/20) pour Côté Formations.", to: "/projets/cote-formations" },
@@ -22,7 +22,7 @@ const COPY = {
         seeProject: "Voir le projet",
         whyYou: "Pourquoi vous",
         practical: "En pratique",
-        practicalItems: ["Stage de 5 mois : du 1er avril au 30 août", "Puis une alternance pour ma 3e année", "Basé à Clermont-Ferrand, mobile dans les alentours, à Paris, Biarritz et Bordeaux — permis B et véhiculé", "Anglais B2 · certifié HubSpot"],
+        practicalItems: ["Stage de 5 mois : du 1er avril au 30 août", "Puis une alternance pour ma 3e année", "Basé à Clermont-Ferrand, mobile dans les alentours, à Paris, Biarritz et Bordeaux. Permis B et véhiculé", "Anglais B2 · certifié HubSpot"],
         closing: "Je serais ravi d'en parler de vive voix, au moment qui vous arrange.",
         contact: "Me contacter",
         cv: "Télécharger mon CV",
@@ -45,7 +45,7 @@ const COPY = {
         title: (c) => (c ? `Why me, for ${c}?` : "Why me?"),
         hello: (c) => (c ? `Hello ${c} team,` : "Hello,"),
         intro: (r) =>
-            `My name is Clément Faillet--Turon, a second-year Bachelor student in Digital Marketing & E-commerce Management at Clermont SB. I'm writing to you about ${r || "a 5-month internship, from April 1 to August 30, followed by a work-study placement for my third year"}. Instead of a classic letter, here are three concrete reasons — with the proof to back them up.`,
+            `My name is Clément Faillet-Turon, a second-year Bachelor student in Digital Marketing & E-commerce Management at Clermont SB. I'm writing to you about ${r || "a 5-month internship, from April 1 to August 30, followed by a work-study placement for my third year"}. Instead of a classic letter, here are three concrete reasons, illustrated by my work.`,
         reasons: [
             { title: "I've already run an online store", text: "With Songes Câlins, the night-light store I launched in May 2026, I handle everything: the Shopify site, the brand identity and acquisition (SEO, Google Ads, YouTube).", proof: "2,700 visits and €300 in revenue over the first two months.", to: "/projets/songes-calins" },
             { title: "I create content people actually watch", text: "Photo and video are my passion. At Inside Urban, I made the shop's Instagram photos and videos; for Côté Formations, we shot Reels, TikToks and YouTube Shorts.", proof: "+200% average interactions per post at Inside Urban; 4,000 views and 1st in the class (17/20) for Côté Formations.", to: "/projets/cote-formations" },
@@ -55,7 +55,7 @@ const COPY = {
         seeProject: "See the project",
         whyYou: "Why you",
         practical: "In practice",
-        practicalItems: ["5-month internship: April 1 to August 30", "Then a work-study placement for my third year", "Based in Clermont-Ferrand, open to the surrounding area, Paris, Biarritz and Bordeaux — driving licence and own car", "English B2 · HubSpot certified"],
+        practicalItems: ["5-month internship: April 1 to August 30", "Then a work-study placement for my third year", "Based in Clermont-Ferrand, open to the surrounding area, Paris, Biarritz and Bordeaux. Driving licence and own car", "English B2 · HubSpot certified"],
         closing: "I'd be glad to talk it over in person, whenever suits you.",
         contact: "Get in touch",
         cv: "Download my CV",
@@ -222,7 +222,7 @@ export default function WhyMe() {
 
                 <Reveal className="mt-10">
                     <p className="text-base leading-relaxed text-smoke">{c.closing}</p>
-                    <p className="mt-4 font-serif text-2xl italic text-ink">Clément Faillet--Turon</p>
+                    <p className="mt-4 font-serif text-2xl italic text-ink">Clément Faillet-Turon</p>
                     <p className="mt-1 text-sm text-smoke">
                         {PROFILE.contact.email} · {PROFILE.contact.phone}
                     </p>

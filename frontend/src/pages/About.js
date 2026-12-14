@@ -11,7 +11,7 @@ const PILLARS = [
     },
     {
         title: "Le détail qui fait sourire",
-        desc: "Un bon visuel ou un mot juste valent mieux qu'un long discours — c'est ce qui reste.",
+        desc: "Un bon visuel ou un mot juste valent mieux qu'un long discours. C'est ce qui reste.",
     },
     {
         title: "Les choses simples, bien faites",

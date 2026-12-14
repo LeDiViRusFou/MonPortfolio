@@ -4,7 +4,8 @@ import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { ArrowUpRight, Camera, Car, Dumbbell, Mountain, Users, X } from "lucide-react";
 import { PROFILE } from "@/data/site";
 import { getLang } from "@/i18n";
-import { MaskedLines, Reveal, Sparkle, Sticker } from "@/components/deco";
+import { MaskedLines, Reveal, Sticker } from "@/components/deco";
+import { Illustration, Flourish } from "@/components/Illustrations";
 
 const M = (n) => `/images/moi/m${n}.jpg`;
 
@@ -76,13 +77,14 @@ const Doodle = ({ className = "", d = "M5 40 C 40 5, 80 5, 115 35" }) => (
     </svg>
 );
 
-function Chapter({ c, children, dark = false, testid }) {
+function Chapter({ c, children, motif, testid }) {
     return (
-        <section data-testid={testid} className={`relative py-16 sm:py-24 ${dark ? "" : ""}`}>
+        <section data-testid={testid} className="relative py-16 sm:py-24">
             <Reveal className="relative z-10 max-w-2xl border-l-2 border-blush/40 pl-5 sm:border-0 sm:pl-0">
                 <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-accent">
                     <span className="grid h-9 w-9 place-items-center rounded-full bg-wine font-display text-[11px] text-bone">{c.n}</span>
                     {c.label}
+                    {motif && <Illustration motif={motif} className="ml-1 w-14 sm:w-20" />}
                 </p>
                 <h2 className="mt-4 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl">{c.title}</h2>
                 <p className="mt-4 text-base leading-relaxed text-smoke sm:text-lg">{c.text}</p>
@@ -113,7 +115,7 @@ export default function QuiJeSuis() {
                 <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-12">
                     <div className="lg:col-span-7">
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                            <Sparkle size={12} className="text-blush" /> {c.kicker}
+                            <Flourish size={12} className="text-blush" /> {c.kicker}
                         </p>
                         <h1 data-testid="qjs-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.6rem]">
                             <MaskedLines lines={c.hero} />
@@ -131,6 +133,7 @@ export default function QuiJeSuis() {
                     </div>
                     <div className="relative mx-auto w-full max-w-sm lg:col-span-5">
                         <Polaroid src={M(24)} caption="Clément Faillet-Turon" rotate={3} onOpen={setOpen} testid="qjs-hero-photo" />
+                        <Illustration motif="camera" className="absolute -right-3 -top-9 z-20 w-24 rotate-12 sm:w-36" />
                         <div className="absolute -left-4 top-10 z-20 sm:-left-10">
                             <Sticker rotate="-7deg">
                                 <Camera size={13} className="text-blush" /> {PROFILE.contact.instagramHandle}
@@ -169,7 +172,7 @@ export default function QuiJeSuis() {
                             </div>
                             <Reveal className="md:col-span-5">
                                 <blockquote data-testid="qjs-quote" className="relative rounded-[2rem] bg-wine p-8 text-bone sm:p-10">
-                                    <Sparkle size={22} className="absolute right-6 top-6 text-blush-light" />
+                                    <Flourish motif="star" size={22} className="absolute right-6 top-6 text-blush-light" />
                                     <p className="font-serif text-2xl italic leading-[1.35] sm:text-3xl">« {c.quote} »</p>
                                 </blockquote>
                             </Reveal>
@@ -177,7 +180,7 @@ export default function QuiJeSuis() {
                     </Chapter>
 
                     {/* 02 mountain */}
-                    <Chapter c={c.mountain} testid="qjs-mountain">
+                    <Chapter c={c.mountain} motif="mountain" testid="qjs-mountain">
                         <div className="grid grid-cols-2 gap-5 md:grid-cols-12 md:gap-6">
                             <div className="col-span-2 md:col-span-7">
                                 <Polaroid src={M(11)} caption={c.mountain.caps[0]} rotate={-1.5} ratio="aspect-[4/3]" onOpen={setOpen} testid="qjs-mountain-lead" />
@@ -236,7 +239,7 @@ export default function QuiJeSuis() {
                     </Chapter>
 
                     {/* 04 eye */}
-                    <Chapter c={c.eye} testid="qjs-eye">
+                    <Chapter c={c.eye} motif="camera" testid="qjs-eye">
                         <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
                             <Polaroid src={M(18)} caption={c.eye.caps[0]} rotate={-2} onOpen={setOpen} testid="qjs-eye-1" />
                             <Polaroid src={M(8)} caption={c.eye.caps[1]} rotate={2} onOpen={setOpen} className="md:mt-12" testid="qjs-eye-2" />
@@ -252,7 +255,7 @@ export default function QuiJeSuis() {
                     </Chapter>
 
                     {/* 05 travel */}
-                    <Chapter c={c.travel} testid="qjs-travel">
+                    <Chapter c={c.travel} motif="suitcase" testid="qjs-travel">
                         <div className="grid grid-cols-2 items-start gap-5 md:grid-cols-12">
                             <Polaroid src={M(5)} caption={c.travel.caps[0]} rotate={-2} onOpen={setOpen} className="md:col-span-4" testid="qjs-travel-1" />
                             <Polaroid src={M(28)} caption={c.travel.caps[1]} rotate={2} onOpen={setOpen} className="md:col-span-3 md:mt-16" testid="qjs-travel-2" />
@@ -291,7 +294,7 @@ export default function QuiJeSuis() {
             <section className="px-5 pb-24 pt-8 sm:px-8">
                 <Reveal className="mx-auto max-w-6xl">
                     <div className="dotted-grid relative overflow-hidden rounded-[2.5rem] bg-wine px-6 py-16 text-bone sm:px-14">
-                        <Sparkle size={28} className="animate-spin-slower absolute right-10 top-10 text-blush-light" />
+                        <Illustration motif="flower" className="absolute right-2 top-2 w-14 rotate-12 sm:right-6 sm:top-5 sm:w-24" />
                         <h2 data-testid="qjs-closing" className="max-w-3xl font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">
                             {c.endTitle} <span className="font-serif font-semibold italic tracking-normal">{c.endSerif}</span>
                         </h2>

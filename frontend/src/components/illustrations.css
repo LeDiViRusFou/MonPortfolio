@@ -1,0 +1,69 @@
+.illustration {
+    display: block;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    pointer-events: none;
+    background-image: url("../assets/motifs-3d.png");
+    background-repeat: no-repeat;
+    background-size: 300% 200%;
+    background-position: var(--illustration-position);
+}
+
+.illustration--flower { --illustration-position: 0% 0%; }
+.illustration--camera { --illustration-position: 50% 0%; }
+.illustration--mountain { --illustration-position: 100% 0%; }
+.illustration--star { --illustration-position: 0% 100%; }
+.illustration--heart { --illustration-position: 50% 100%; }
+.illustration--suitcase { --illustration-position: 100% 100%; }
+
+.flourish {
+    display: inline-block;
+    flex: none;
+    width: 1em;
+    height: 1em;
+    pointer-events: none;
+}
+
+.flourish--flower {
+    background:
+        radial-gradient(circle at 50% 49%, #fff1d9 .11em, transparent .13em),
+        radial-gradient(circle at 50% 22%, currentColor .2em, transparent .22em),
+        radial-gradient(circle at 77% 42%, currentColor .2em, transparent .22em),
+        radial-gradient(circle at 66% 74%, currentColor .2em, transparent .22em),
+        radial-gradient(circle at 34% 74%, currentColor .2em, transparent .22em),
+        radial-gradient(circle at 23% 42%, currentColor .2em, transparent .22em);
+}
+
+.flourish--star {
+    background-color: currentColor;
+    clip-path: polygon(50% 1%, 64% 34%, 100% 38%, 73% 62%, 79% 98%, 50% 81%, 21% 98%, 27% 62%, 0% 38%, 36% 34%);
+}
+
+.illustrated-heading {
+    display: grid;
+    gap: .75rem;
+    align-items: center;
+}
+
+.illustrated-heading__art {
+    width: clamp(5.5rem, 15vw, 10.5rem);
+    justify-self: start;
+    transform: rotate(7deg);
+}
+
+@media (min-width: 640px) {
+    .illustrated-heading {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: clamp(.75rem, 2vw, 2rem);
+    }
+}
+
+@media print {
+    .illustrated-heading {
+        display: block;
+    }
+
+    .illustration {
+        display: none;
+    }
+}

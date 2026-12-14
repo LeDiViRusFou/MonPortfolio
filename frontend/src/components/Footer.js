@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { t } from "@/i18n";
 import { ArrowUp, ArrowUpRight, Mail, MapPin, Phone, ExternalLink, Camera, Navigation } from "lucide-react";
 import { PROFILE } from "@/data/site";
-import { Sparkle } from "@/components/deco";
+import { Flourish } from "@/components/Illustrations";
 
 export default function Footer() {
     const toTop = () => {
@@ -24,7 +24,7 @@ export default function Footer() {
             <div className="dotted-grid absolute inset-0 opacity-20" aria-hidden="true" />
             <div className="relative mx-auto max-w-6xl px-6 pb-12 pt-20 sm:px-10">
                 <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-blush-light">
-                    <Sparkle size={13} /> {t("Discutons")}
+                    <Flourish size={13} /> {t("Discutons")}
                 </p>
                 <h2 className="mt-4 max-w-3xl font-display text-2xl font-bold leading-tight sm:text-3xl">
                     {t("Un stage de 5 mois, une alternance ou juste un café pour parler e-commerce ?")}

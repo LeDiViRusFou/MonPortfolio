@@ -1,23 +1,5 @@
 import { motion } from "framer-motion";
-import Marquee from "react-fast-marquee";
-import { Sparkle as SparkleIcon } from "lucide-react";
-
-export const Sparkle = ({ className = "", size = 18 }) => (
-    <svg
-        viewBox="0 0 40 40"
-        width={size}
-        height={size}
-        className={className}
-        fill="currentColor"
-        aria-hidden="true"
-    >
-        <path d="M20 1l3.4 15.6L39 20l-15.6 3.4L20 39l-3.4-15.6L1 20l15.6-3.4L20 1z" />
-    </svg>
-);
-
-export const GlossyBubble = ({ className = "", style }) => (
-    <div className={`gloss-bubble ${className}`} style={style} aria-hidden="true" />
-);
+import { Flourish } from "@/components/Illustrations";
 
 export const Sticker = ({ children, className = "", rotate = "-3deg" }) => (
     <span className={`sticker animate-float ${className}`} style={{ "--rot": rotate }}>
@@ -57,29 +39,13 @@ export const MaskedLines = ({ lines, className = "", lineClassName = "" }) => (
 export const SectionHead = ({ kicker, title, children, className = "" }) => (
     <Reveal className={`max-w-2xl ${className}`}>
         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
-            <Sparkle size={13} className="text-blush" /> {kicker}
+            <Flourish size={13} className="text-blush" /> {kicker}
         </p>
         <h2 className="mt-3 font-display text-2xl font-bold leading-tight tracking-tight text-ink sm:text-3xl lg:text-4xl">
             {title}
         </h2>
         {children ? <div className="mt-4 text-base leading-relaxed text-smoke">{children}</div> : null}
     </Reveal>
-);
-
-export const MarqueeBand = ({ items }) => (
-    <div
-        data-testid="marquee-band"
-        className="border-y border-blush/30 bg-blush-soft py-4 text-accent"
-    >
-        <Marquee speed={40} gradient={false} pauseOnHover>
-            {items.map((item, i) => (
-                <span key={i} className="mx-6 flex items-center gap-6 whitespace-nowrap font-display text-sm font-bold uppercase tracking-[0.18em]">
-                    {item}
-                    <Sparkle size={13} className="text-blush" />
-                </span>
-            ))}
-        </Marquee>
-    </div>
 );
 
 export const Pill = ({ children, className = "", ...props }) => (

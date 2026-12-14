@@ -4,7 +4,8 @@ import { toast } from "sonner";
 import { ArrowUpRight, Check, Download, Link2, Printer } from "lucide-react";
 import { PROFILE } from "@/data/site";
 import { useLang } from "@/i18n";
-import { Reveal, Sparkle } from "@/components/deco";
+import { Reveal } from "@/components/deco";
+import { IllustratedHeading, Flourish } from "@/components/Illustrations";
 
 const COPY = {
     fr: {
@@ -164,14 +165,16 @@ export default function WhyMe() {
         <div data-testid="page-why-me" className="px-5 pb-24 pt-32 sm:px-8 lg:pt-40 print:pt-6">
             <div className="mx-auto max-w-4xl">
                 <Reveal>
-                    <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                        <Sparkle size={12} className="text-blush" /> {c.kicker}
-                    </p>
-                    <h1 data-testid="whyme-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink [overflow-wrap:anywhere] sm:text-5xl">
-                        {c.title(company)}
-                    </h1>
-                    <p className="mt-8 font-serif text-xl italic leading-relaxed text-ink">{c.hello(company)}</p>
-                    <p data-testid="whyme-intro" className="mt-4 text-base leading-relaxed text-smoke sm:text-lg">{c.intro(role)}</p>
+                    <IllustratedHeading motif="star">
+                        <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
+                            <Flourish size={12} className="text-blush" /> {c.kicker}
+                        </p>
+                        <h1 data-testid="whyme-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink [overflow-wrap:anywhere] sm:text-5xl">
+                            {c.title(company)}
+                        </h1>
+                        <p className="mt-8 font-serif text-xl italic leading-relaxed text-ink">{c.hello(company)}</p>
+                        <p data-testid="whyme-intro" className="mt-4 text-base leading-relaxed text-smoke sm:text-lg">{c.intro(role)}</p>
+                    </IllustratedHeading>
                 </Reveal>
 
                 <div className="mt-12 space-y-5">

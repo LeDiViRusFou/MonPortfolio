@@ -36,17 +36,6 @@ export let PROFILE = {
         instagram: "https://www.instagram.com/clement1519.photos",
         instagramHandle: "@clement1519.photos",
     },
-    marquee: [
-        "Songes Câlins",
-        "E-commerce Shopify",
-        "Marketing digital",
-        "Stratégie de communication",
-        "UX & personas",
-        "Analyse de données",
-        "Photo & vidéo",
-        "Recherche stage: 5 mois",
-        "Alternance 3e année",
-    ],
     about: [
         "Je suis en 2e année de Bachelor Marketing Digital & E-commerce Management à Clermont SB. Ce qui me plaît dans ce métier, c'est qu'on ne choisit pas entre la créativité et les chiffres : il faut les deux, en même temps.",
         "Je me présente comme Brand & Content Strategist parce que c'est ce que je fais vraiment : construire une marque de bout en bout. Avec Songes Câlins, ma boutique de veilleuses, je pilote le site, l'identité et l'acquisition (SEO, Google Ads, YouTube). Chez Inside Urban, j'ai créé les photos et vidéos Instagram de la boutique. Et derrière l'objectif, la photo reste ma passion, surtout pour le cadrage et la composition.",

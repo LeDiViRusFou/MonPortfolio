@@ -20,7 +20,6 @@ export const EN_OVERRIDES = {
             "At school, I work on real topics, including brand strategy, UX, finance and data, with two experiences abroad: a study exchange in Dublin and a summer school in Portugal, entirely in English. Next up? A 5-month internship from April 1 to August 30, then a work-study placement for my third year, in a team that wants people to bring ideas.",
         ],
         contact: { location: "Clermont-Ferrand", mobility: "Clermont-Ferrand area, Paris, Biarritz, Bordeaux · driving licence and own car" },
-        marquee: ["Songes Câlins", "Shopify e-commerce", "Digital marketing", "Communication strategy", "UX & personas", "Data analysis", "Photo & video", "Internship: 5 months", "Third-year work-study"],
         timeline: [
             { when: "Since May 2026", what: "Founder of Songes Câlins", where: "E-commerce · Clermont-Ferrand" },
             { when: "June to Aug. 2026", what: "Sales associate & community manager at Inside Urban", where: "Instagram photos and videos · +200% average interactions per post" },

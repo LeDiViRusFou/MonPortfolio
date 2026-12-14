@@ -30,6 +30,20 @@ export const useLang = () => useContext(LangContext);
 export const t = (fr) => (current === "en" ? DICT[fr] ?? fr : fr);
 
 const DICT = {
+    "Ce que je fais": "What I do",
+    "De la stratégie à l’image, voici ce que j’aime construire et la suite que je cherche.": "From strategy to visuals, here is what I like to make and what I am looking for next.",
+    "Construire une marque": "Building a brand",
+    "Avec Songes Câlins, je crée l’identité de ma boutique Shopify, je pilote le site et je travaille sur son acquisition.": "At Songes Câlins, I create the brand identity, run the Shopify store and work on customer acquisition.",
+    "Découvrir Songes Câlins": "Discover Songes Câlins",
+    "Photo et vidéo": "Photography and video",
+    "De la prise de vue au montage, je crée des visuels pour des marques et pour mes projets personnels.": "From shooting to editing, I create visuals for brands and for my personal projects.",
+    "Parcourir la galerie": "Browse the gallery",
+    "Comprendre avant de créer": "Research before design",
+    "Stratégie de communication, UX, personas et analyse de données. Mes études de cas montrent comment je passe de la recherche à l’action.": "Communication strategy, UX, personas and data analysis. My case studies show how I turn research into action.",
+    "Voir mes études de cas": "See my case studies",
+    "Stage et alternance": "Internship and work-study",
+    "Je cherche un stage de cinq mois en marketing digital ou en e-commerce, puis une alternance pour ma troisième année.": "I am looking for a five-month internship in digital marketing or e-commerce, followed by a work-study placement in my third year.",
+    "Parlons-en": "Let's talk",
     Voyages: "Travels",
     "Qui je suis ?": "Who am I?",
     "Le Sancy": "The Sancy",

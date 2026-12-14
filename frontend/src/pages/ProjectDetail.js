@@ -2,8 +2,16 @@ import { Link, useParams, Navigate } from "react-router-dom";
 import { t } from "@/i18n";
 import { ArrowLeft, ArrowUpRight, Check, ExternalLink } from "lucide-react";
 import { PROJECTS } from "@/data/site";
-import { Reveal, Sparkle } from "@/components/deco";
+import { Reveal } from "@/components/deco";
+import { IllustratedHeading, Flourish } from "@/components/Illustrations";
 import VideoFeature from "@/components/VideoFeature";
+
+const PROJECT_MOTIFS = {
+    "songes-calins": "flower",
+    "cote-formations": "camera",
+    "san-telmo": "heart",
+    "zesthetic": "flower",
+};
 
 export default function ProjectDetail() {
     const { slug } = useParams();
@@ -16,20 +24,22 @@ export default function ProjectDetail() {
         <div data-testid="project-detail" className="px-5 pb-24 pt-32 sm:px-8 lg:pt-40">
             <div className="mx-auto max-w-5xl">
                 <Reveal>
-                    <Link
-                        to="/projets"
-                        data-testid="project-back-link"
-                        className="inline-flex items-center gap-2 text-sm font-bold text-smoke transition-colors hover:text-accent"
-                    >
-                        <ArrowLeft size={15} /> {t("Tous les projets")}
-                    </Link>
-                    <p className="mt-8 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
-                        <Sparkle size={13} className="text-blush" /> {p.kicker}
-                    </p>
-                    <h1 className="mt-3 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-                        {p.title}
-                    </h1>
-                    <p className="mt-4 max-w-2xl font-serif text-lg italic leading-relaxed text-smoke sm:text-xl">{p.tagline}</p>
+                    <IllustratedHeading motif={PROJECT_MOTIFS[p.slug] ?? "star"}>
+                        <Link
+                            to="/projets"
+                            data-testid="project-back-link"
+                            className="inline-flex items-center gap-2 text-sm font-bold text-smoke transition-colors hover:text-accent"
+                        >
+                            <ArrowLeft size={15} /> {t("Tous les projets")}
+                        </Link>
+                        <p className="mt-8 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
+                            <Flourish size={13} className="text-blush" /> {p.kicker}
+                        </p>
+                        <h1 className="mt-3 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+                            {p.title}
+                        </h1>
+                        <p className="mt-4 max-w-2xl font-serif text-lg italic leading-relaxed text-smoke sm:text-xl">{p.tagline}</p>
+                    </IllustratedHeading>
                 </Reveal>
 
                 <Reveal delay={0.1} className="mt-10 grid gap-4 sm:grid-cols-3">
@@ -140,7 +150,7 @@ export default function ProjectDetail() {
                 {p.quote && (
                     <Reveal className="mt-16">
                         <figure data-testid="project-quote" className="relative overflow-hidden rounded-[2rem] bg-wine p-8 text-bone sm:p-12">
-                            <Sparkle size={24} className="absolute right-8 top-8 text-blush-light" />
+                            <Flourish size={24} className="absolute right-8 top-8 text-blush-light" />
                             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-blush-light">{t("Ils en parlent")}</p>
                             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-bone/80">{p.quote.context}</p>
                             <blockquote className="mt-6 font-serif text-xl italic leading-relaxed sm:text-2xl" lang="en">

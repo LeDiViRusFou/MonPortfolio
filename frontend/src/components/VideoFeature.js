@@ -2,7 +2,8 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { FEATURED_VIDEO } from "@/data/site";
 import { t } from "@/i18n";
-import { Reveal, Sparkle } from "@/components/deco";
+import { Reveal } from "@/components/deco";
+import { Flourish } from "@/components/Illustrations";
 
 export default function VideoFeature({ showLink = false }) {
     const v = FEATURED_VIDEO;
@@ -23,7 +24,7 @@ export default function VideoFeature({ showLink = false }) {
                 <div className="mt-7 grid gap-8 lg:grid-cols-12">
                     <div className="lg:col-span-5">
                         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
-                            <Sparkle size={13} className="text-blush" /> {t("L'impact")}
+                            <Flourish size={13} className="text-blush" /> {t("L'impact")}
                         </p>
                         <h3 className="mt-2 font-display text-xl font-bold leading-snug text-ink sm:text-2xl">{v.title}</h3>
                         <p className="mt-3 text-sm leading-relaxed text-smoke">{v.text}</p>

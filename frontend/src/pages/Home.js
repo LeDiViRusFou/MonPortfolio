@@ -2,12 +2,13 @@ import { useRef } from "react";
 import { t } from "@/i18n";
 import { Link } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowUpRight, ArrowRight, Check, Download, ExternalLink, Sparkles } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Check, Download, ExternalLink } from "lucide-react";
 import { PROFILE, PROJECTS, HOME_PROJECTS } from "@/data/site";
-import { MaskedLines, MarqueeBand, Reveal, SectionHead, Sparkle, Sticker, GlossyBubble, ButtonPrimary } from "@/components/deco";
+import { MaskedLines, Reveal, SectionHead, Sticker } from "@/components/deco";
+import { Illustration, Flourish } from "@/components/Illustrations";
 import ProjectCard from "@/components/ProjectCard";
 import VideoCarousel from "@/components/VideoCarousel";
-
+import TopicDeck from "@/components/TopicDeck";
 
 function Hero() {
     const ref = useRef(null);
@@ -21,13 +22,13 @@ function Hero() {
                 <div className="lg:col-span-7">
                     <Reveal>
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                            <Sparkle size={12} className="text-blush" />
-                            Clément Faillet-Turon — {PROFILE.title}
+                            <Flourish size={12} className="text-blush" />
+                            Clément Faillet-Turon, {PROFILE.title}
                         </p>
                     </Reveal>
                     <h1
                         data-testid="hero-title"
-                            className="mt-6 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-[3.3rem] xl:text-[3.8rem]"
+                            className="mt-6 font-display text-4xl font-bold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-[3.3rem] xl:text-[3.8rem]"
                     >
                         <MaskedLines lines={PROFILE.heroLines} />
                     </h1>
@@ -72,17 +73,16 @@ function Hero() {
                         </motion.div>
                         <div className="absolute -left-6 top-8 z-20 sm:-left-10" style={{ y: yDeco }}>
                             <Sticker rotate="-6deg">
-                                <Sparkles size={13} className="text-blush" /> {t("Fondateur de Songes Câlins")}
+                                <Flourish size={13} className="text-blush" /> {t("Fondateur de Songes Câlins")}
                             </Sticker>
                         </div>
                         <div className="absolute -bottom-5 -right-2 z-20 sm:-right-6" style={{ y: yDeco }}>
                             <Sticker rotate="3deg">{t("Stage 5 mois · Alternance")}</Sticker>
                         </div>
                     </motion.div>
-                    <motion.div style={{ y: yDeco }} className="pointer-events-none absolute inset-0" aria-hidden="true">
-                        <GlossyBubble className="animate-float absolute -right-4 top-0 h-24 w-24 opacity-90" />
-                        <GlossyBubble className="absolute -left-8 bottom-10 h-14 w-14 opacity-70" />
-                        <Sparkle size={26} className="animate-spin-slower absolute -top-6 right-10 text-blush" />
+                    <motion.div style={{ y: yDeco }} className="pointer-events-none absolute inset-0 z-30" aria-hidden="true">
+                        <Illustration motif="flower" className="absolute -right-3 -top-10 w-24 rotate-12 sm:-right-6 sm:w-36" />
+                        <Illustration motif="star" className="absolute -left-2 bottom-4 w-14 -rotate-12 sm:-left-5 sm:w-20" />
                     </motion.div>
                 </div>
             </div>
@@ -112,19 +112,19 @@ function SongesFeature() {
                             </div>
                             <div>
                                 <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
-                                    <Sparkle size={13} className="text-blush" /> {t("Projet personnel · E-commerce")}
+                                    <Flourish size={13} className="text-blush" /> {t("Projet personnel · E-commerce")}
                                 </p>
                                 <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-                                    Songes <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">Câlins</span>
+                                    Songes <span className="title-accent">Câlins</span>
                                 </h2>
                                 <p className="mt-5 text-base leading-relaxed text-smoke">
-                                    {t("Ma boutique en ligne de veilleuses pour bébés et enfants : lapin, licorne ou tortue, un petit compagnon lumineux qui prend place dans le rituel du soir. Je l'ai construite de A à Z — du choix des modèles au service client.")}
+                                    {t("Ma boutique en ligne de veilleuses pour bébés et enfants : lapin, licorne ou tortue, un petit compagnon lumineux qui prend place dans le rituel du soir. Je l'ai construite de A à Z, du choix des modèles au service client.")}
                                 </p>
                                 <ul className="mt-7 space-y-3.5">
                                     {[
                                         "Une boutique Shopify complète : fiches produits, avis parents, guide de choix",
                                         "Un ton tendre et rassurant, pensé pour les parents au moment du coucher",
-                                        "Le journal, la FAQ, les retours accompagnés — tous les détails qui rassurent",
+                                        "Le journal, la FAQ, les retours accompagnés : des détails qui rassurent",
                                         "Des prix clairs, dès 22,99 €",
                                     ].map((item, i) => (
                                         <li key={i} className="flex items-start gap-3 text-sm leading-relaxed text-smoke">
@@ -240,13 +240,13 @@ function FinalCta() {
             <div className="mx-auto max-w-6xl">
                 <Reveal>
                     <div className="dotted-grid relative overflow-hidden rounded-[2.5rem] bg-wine px-6 py-16 text-center text-bone sm:px-12">
-                        <Sparkle size={30} className="animate-spin-slower absolute left-10 top-10 text-blush-light" />
-                        <Sparkle size={20} className="animate-spin-slower absolute bottom-12 right-14 text-blush" />
+                        <Illustration motif="heart" className="absolute left-2 top-1 w-12 -rotate-12 sm:left-7 sm:top-6 sm:w-20" />
+                        <Flourish motif="star" size={18} className="absolute bottom-8 right-7 text-blush-light" />
                         <h2 className="mx-auto max-w-2xl font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
                             {t("Un stage, une alternance, ou juste envie d'échanger ?")}
                         </h2>
                         <p className="mx-auto mt-4 max-w-xl text-bone/70">
-                            {t("Écrivez-moi en deux minutes — je réponds à tout, sérieusement.")}
+                            {t("Écrivez-moi en deux minutes. Je réponds à chaque message.")}
                         </p>
                         <Link
                             to="/contact"
@@ -274,10 +274,10 @@ function WhoTeaser() {
                 <Link to="/qui-je-suis" data-testid="home-who-teaser" className="group grid items-center gap-10 overflow-hidden rounded-[2.5rem] bg-blush-soft p-7 sm:p-12 lg:grid-cols-2">
                     <div>
                         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
-                            <Sparkle size={13} className="text-blush" /> {t("Qui je suis ?")}
+                            <Flourish size={13} className="text-blush" /> {t("Qui je suis ?")}
                         </p>
-                        <h2 className="mt-3 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl">
-                            {t("Un aventurier, un photographe,")} <span className="font-serif font-semibold italic tracking-normal pr-[0.08em]">{t("un amoureux de la vie.")}</span>
+                        <h2 className="mt-3 font-display text-3xl font-bold leading-[1.12] tracking-tight text-ink sm:text-4xl">
+                            <span className="title-accent">{t("La photo, la montagne")}</span> {t("et le reste.")}
                         </h2>
                         <p className="mt-4 max-w-md text-base leading-relaxed text-smoke">{t("Montagne, escalade, photo, voyages, voitures… et la timidité que j'ai appris à transformer en force.")}</p>
                         <span className="mt-7 inline-flex items-center gap-2 rounded-full bg-wine px-6 py-3 text-sm font-bold text-bone transition-transform duration-300 group-hover:scale-[1.04]">
@@ -295,7 +295,7 @@ function WhoTeaser() {
                                 <span className="block aspect-[4/5] overflow-hidden rounded-xl">
                                     <img src={src} alt={cap} loading="lazy" className="h-full w-full object-cover" />
                                 </span>
-                                <span className="mt-1.5 block px-1 font-serif text-xs italic text-smoke">{cap}</span>
+                                <span className="mt-1.5 block px-1 text-xs text-smoke">{cap}</span>
                             </span>
                         ))}
                     </div>
@@ -309,7 +309,7 @@ export default function Home() {
     return (
         <div data-testid="page-home">
             <Hero />
-            <MarqueeBand items={PROFILE.marquee} />
+            <TopicDeck />
             <SongesFeature />
             <WhoTeaser />
             <SelectedProjects />

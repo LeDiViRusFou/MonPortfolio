@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
 import { t } from "@/i18n";
-import { Download, ArrowUpRight, Check, Sparkles as SparklesIcon } from "lucide-react";
+import { Download, ArrowUpRight, Check } from "lucide-react";
 import { PROFILE } from "@/data/site";
-import { Reveal, SectionHead, Sparkle, Sticker } from "@/components/deco";
+import { Reveal, SectionHead, Sticker } from "@/components/deco";
+import { Illustration, Flourish } from "@/components/Illustrations";
 
 const PILLARS = [
     {
@@ -11,7 +12,7 @@ const PILLARS = [
     },
     {
         title: "Le détail qui fait sourire",
-        desc: "Un bon visuel ou un mot juste valent mieux qu'un long discours — c'est ce qui reste.",
+        desc: "Un bon visuel ou un mot juste valent mieux qu'un long discours. C'est ce qui reste.",
     },
     {
         title: "Les choses simples, bien faites",
@@ -27,12 +28,12 @@ export default function About() {
                     <div className="lg:col-span-7">
                         <Reveal>
                             <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                                <Sparkle size={12} className="text-blush" /> {t("À propos")}
+                                <Flourish size={12} className="text-blush" /> {t("À propos")}
                             </p>
                         </Reveal>
                         <Reveal delay={0.1}>
-                            <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-                                {t("Bonjour, moi c'est")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">Clément</span>.
+                            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+                                {t("Bonjour, moi c'est")} <span className="title-accent">Clément</span>.
                             </h1>
                         </Reveal>
                         <Reveal delay={0.2}>
@@ -69,9 +70,10 @@ export default function About() {
                                     className="h-auto w-full"
                                 />
                             </div>
+                            <Illustration motif="flower" className="absolute -bottom-5 -left-3 w-24 -rotate-12 sm:w-32" />
                             <div className="absolute -top-3 right-6">
                                 <Sticker rotate="4deg">
-                                    <SparklesIcon size={13} className="text-blush" /> {t("Moi, fleurs")}
+                                    <Flourish size={13} className="text-blush" /> {t("Moi, fleurs")}
                                 </Sticker>
                             </div>
                         </Reveal>

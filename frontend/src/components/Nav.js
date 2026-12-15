@@ -3,7 +3,7 @@ import { t, useLang } from "@/i18n";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, Moon, Sun, X, ArrowUpRight } from "lucide-react";
-import { Sparkle } from "@/components/deco";
+import { Flourish } from "@/components/Illustrations";
 
 const LINKS = [
     { to: "/qui-je-suis", label: "Qui je suis ?" },
@@ -17,7 +17,7 @@ const LINKS = [
 export const Logo = ({ className = "" }) => (
     <Link to="/" data-testid="nav-logo" className={`group flex items-center gap-2.5 ${className}`}>
         <span className="grid h-10 w-10 place-items-center rounded-xl bg-wine transition-transform duration-300 group-hover:rotate-6">
-            <Sparkle size={18} className="text-blush-light transition-transform duration-300 group-hover:scale-125" />
+            <Flourish size={18} className="text-blush-light transition-transform duration-300 group-hover:scale-125" />
         </span>
         <span className="hidden font-display text-sm font-bold leading-tight text-ink sm:block lg:hidden xl:block">
             Clément Faillet-Turon

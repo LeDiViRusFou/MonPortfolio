@@ -3,7 +3,8 @@ import { t } from "@/i18n";
 import { X, Play } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { GALLERY_GROUPS, GALLERY_FILTERS, VIDEOS } from "@/data/site";
-import { Reveal, Sparkle } from "@/components/deco";
+import { Reveal } from "@/components/deco";
+import { IllustratedHeading, Flourish } from "@/components/Illustrations";
 import VideoFeature from "@/components/VideoFeature";
 import { PROFILE } from "@/data/site";
 
@@ -51,15 +52,17 @@ export default function Gallery() {
         <div data-testid="page-gallery" className="px-5 pb-24 pt-32 sm:px-8 lg:pt-40">
             <div className="mx-auto max-w-6xl">
                 <Reveal>
-                    <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                        <Sparkle size={12} className="text-blush" /> {t("Galerie")}
-                    </p>
-                    <h1 className="mt-6 max-w-3xl font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-                        {t("Mes visuels,")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">{t("sans filtre")}</span>.
-                    </h1>
-                    <p className="mt-5 max-w-2xl text-base leading-relaxed text-smoke">
-                        {t("Mes créations perso, les planches de mes projets d'école et des expérimentations — Songes Câlins a sa propre vitrine dans le site. Cliquez pour agrandir.")}
-                    </p>
+                    <IllustratedHeading motif="camera">
+                        <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
+                            <Flourish size={12} className="text-blush" /> {t("Galerie")}
+                        </p>
+                        <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+                            {t("Photos, vidéos et")} <span className="title-accent">{t("créations visuelles")}</span>.
+                        </h1>
+                        <p className="mt-5 max-w-2xl text-base leading-relaxed text-smoke">
+                            {t("Mes créations perso, les planches de mes projets d'école et des expérimentations. Songes Câlins a sa propre vitrine dans le site. Cliquez pour agrandir.")}
+                        </p>
+                    </IllustratedHeading>
                 </Reveal>
 
                 <Reveal delay={0.15} className="mt-10 flex flex-wrap gap-2.5">
@@ -83,7 +86,7 @@ export default function Gallery() {
                     <section key={group.key} data-testid={`gallery-group-${group.key}`} className={gi === 0 ? "mt-14" : "mt-20"}>
                         <Reveal>
                             <div className="flex flex-wrap items-center gap-3">
-                                <Sparkle size={15} className="text-blush" />
+                                <Flourish size={15} className="text-blush" />
                                 <h2 className="font-display text-xl font-bold tracking-tight text-ink sm:text-2xl">{group.title}</h2>
                                 <span className="rounded-full border border-blush/40 bg-blush-soft px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-accent">
                                     {group.items.length} {t("visuels")}
@@ -117,7 +120,7 @@ export default function Gallery() {
 
                 <Reveal className="mt-24">
                     <div className="flex items-center gap-3">
-                        <Sparkle size={16} className="text-blush" />
+                        <Flourish size={16} className="text-blush" />
                         <h2 className="font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">{t("Côté vidéo")}</h2>
                     </div>
                     <p className="mt-3 max-w-2xl text-smoke">{t("Quelques vidéos tournées et montées dans le cadre de mes projets.")}</p>

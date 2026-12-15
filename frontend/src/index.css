@@ -102,6 +102,18 @@ html.night {
     }
 }
 
+@layer components {
+    .title-accent {
+        font-weight: 800;
+        background-image: linear-gradient(177deg, transparent 7%, rgb(var(--c-blush) / 34%) 8% 89%, transparent 90%);
+        background-position: left 88%;
+        background-size: 100% .34em;
+        background-repeat: no-repeat;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+    }
+}
+
 html.lenis,
 html.lenis body {
     height: auto;

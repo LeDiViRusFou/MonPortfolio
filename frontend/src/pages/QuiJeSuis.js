@@ -4,14 +4,19 @@ import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { ArrowUpRight, Camera, Car, Dumbbell, Mountain, Users, X } from "lucide-react";
 import { PROFILE } from "@/data/site";
 import { getLang } from "@/i18n";
-import { MaskedLines, Reveal, Sparkle, Sticker } from "@/components/deco";
+import { MaskedLines, Reveal, Sticker } from "@/components/deco";
+import { Illustration, Flourish } from "@/components/Illustrations";
 
 const M = (n) => `/images/moi/m${n}.jpg`;
 
 const COPY = {
     fr: {
         kicker: "Qui je suis ?",
-        hero: [{ text: "Un aventurier," }, { text: "un photographe,", serif: true }, { text: "un amoureux de la vie." }],
+        hero: [
+            { text: "Un appareil photo," },
+            { text: "des chaussures de rando", emphasis: true },
+            { text: "et l'envie de sortir." },
+        ],
         heroText: "Je vois la beauté dans les détails. J'aime voyager, découvrir des cultures, ma région et ses montagnes, la musique, les voitures. Et je suis toujours en première ligne pour essayer quelque chose de nouveau.",
         tags: ["Montagne", "Escalade", "Callisthénie", "Musculation", "Photo", "Musique", "Voitures", "Vie associative"],
         before: { n: "01", label: "Avant", title: "Autrefois, j'étais un grand timide.", text: "Je ne sortais pas de chez moi, et j'enviais les autres. Puis il y a eu un long travail sur moi : apprendre à surpasser mes faiblesses, et en faire mes forces.", caption: "Un ami, que j'ai photographié dans le noir" },
@@ -19,18 +24,22 @@ const COPY = {
         mountain: { n: "02", label: "Ma région", title: "Les volcans d'Auvergne, mon terrain de jeu.", text: "J'aime ma région et ses montagnes. Sorties en montagne, randonnées, du Sancy à la chaîne des Puys, levers et couchers de soleil : c'est là que je recharge les batteries.", box: "Un soir, j'ai traversé une tempête de neige pour monter au puy de Dôme.", boxCap: "La preuve, filmée en pleine nuit", caps: ["Au sommet du Sancy, sous la neige", "Le puy de Dôme", "Clermont-Ferrand, ma ville", "Les volcans au coucher du soleil", "Sur le toit de la région"] },
         body: { n: "03", label: "Se dépasser", title: "Le corps comme terrain d'entraînement.", text: "Musculation, callisthénie, escalade : la même idée à chaque fois. Se fixer un objectif un peu trop haut, et travailler jusqu'à l'atteindre.", cards: [["Musculation", "La régularité avant tout."], ["Callisthénie", "Le poids du corps, et beaucoup de patience."], ["Escalade", "Trouver la prise suivante, une à la fois."]] },
         eye: { n: "04", label: "L'œil", title: "La photo, ou l'art de voir les détails.", text: "Un mur peint, une statue, une ville la nuit : j'aime garder un souvenir en photo, ou créer des visuels à partir de ce qui m'entoure.", caps: ["Street art", "Une statue au musée", "La ville, la nuit", "Couleurs de rue", "La lumière en forêt"], insta: "Voir mes photos sur Instagram" },
-        travel: { n: "05", label: "Ailleurs", title: "Voyager pour découvrir d'autres cultures.", text: "Dublin, une summer school à Lisbonne, Biarritz… chaque voyage m'apprend une autre façon de vivre — et me donne de nouvelles idées.", caps: ["Biarritz", "Au pied du phare", "Une pause en ville"], link: "Voir mes voyages" },
-        passions: { n: "06", label: "Passions", title: "Les belles voitures.", text: "J'ai un faible pour les belles voitures : le design, les lignes, le soin du détail — encore lui.", caps: ["Un classique", "Le rouge, évidemment", "Des lignes parfaites"] },
+        travel: { n: "05", label: "Ailleurs", title: "Voyager pour découvrir d'autres cultures.", text: "Dublin, une summer school à Lisbonne, Biarritz… chaque voyage m'apprend une autre façon de vivre et me donne de nouvelles idées.", caps: ["Biarritz", "Au pied du phare", "Une pause en ville"], link: "Voir mes voyages" },
+        passions: { n: "06", label: "Passions", title: "Les belles voitures.", text: "J'ai un faible pour les belles voitures : le design, les lignes, toujours le soin du détail.", caps: ["Un classique", "Le rouge, évidemment", "Des lignes parfaites"] },
         involved: { n: "07", label: "S'impliquer", title: "Être là où les choses se passent.", text: "Je m'implique dans les associations et la vie de mon école. Galas, événements, projets : je préfère participer plutôt que regarder.", caption: "Soir de gala" },
         endTitle: "Je ne laisse jamais rien au hasard :",
-        endSerif: "j'agis pour que les choses se passent.",
+        endEmphasis: "j'agis pour que les choses se passent.",
         endText: "Dans le pro comme dans la vie perso, je cherche toujours à me dépasser. Si c'est ce que vous cherchez dans une équipe, parlons-en.",
         cta: "Me contacter",
         projects: "Voir mes projets",
     },
     en: {
         kicker: "Who am I?",
-        hero: [{ text: "An adventurer," }, { text: "a photographer,", serif: true }, { text: "in love with life." }],
+        hero: [
+            { text: "A camera," },
+            { text: "a pair of hiking boots", emphasis: true },
+            { text: "and the urge to get outdoors." },
+        ],
         heroText: "I see beauty in the details. I love travelling, discovering cultures, my region and its mountains, music, cars. And I'm always first in line to try something new.",
         tags: ["Mountains", "Climbing", "Calisthenics", "Weight training", "Photo", "Music", "Cars", "Student life"],
         before: { n: "01", label: "Before", title: "I used to be very shy.", text: "I didn't go out, and I envied other people. Then came a long journey of working on myself: learning to overcome my weaknesses, and turn them into strengths.", caption: "A friend I photographed in the dark" },
@@ -38,11 +47,11 @@ const COPY = {
         mountain: { n: "02", label: "My region", title: "The Auvergne volcanoes, my playground.", text: "I love my region and its mountains. Mountain outings, hikes, from the Sancy to the Chaîne des Puys, sunrises and sunsets: that's where I recharge.", box: "One night, I walked through a snowstorm to climb the Puy de Dôme.", boxCap: "The proof, filmed in the middle of the night", caps: ["At the top of the Sancy, in the snow", "The Puy de Dôme", "Clermont-Ferrand, my city", "Volcanoes at sunset", "On the roof of the region"] },
         body: { n: "03", label: "Pushing limits", title: "My body as a training ground.", text: "Weight training, calisthenics, climbing: the same idea every time. Set a goal slightly too high, and work until you reach it.", cards: [["Weight training", "Consistency first."], ["Calisthenics", "Bodyweight, and a lot of patience."], ["Climbing", "Find the next hold, one at a time."]] },
         eye: { n: "04", label: "The eye", title: "Photography, or the art of seeing details.", text: "A painted wall, a statue, a city at night: I love keeping a memory in a photo, or creating visuals from my surroundings.", caps: ["Street art", "A statue at the museum", "The city at night", "Street colours", "Light in the forest"], insta: "See my photos on Instagram" },
-        travel: { n: "05", label: "Elsewhere", title: "Travelling to discover other cultures.", text: "Dublin, a summer school in Lisbon, Biarritz… every trip teaches me another way of living — and gives me new ideas.", caps: ["Biarritz", "By the lighthouse", "A break in town"], link: "See my travels" },
-        passions: { n: "06", label: "Passions", title: "Beautiful cars.", text: "I have a soft spot for beautiful cars: the design, the lines, the attention to detail — again.", caps: ["A classic", "Red, obviously", "Perfect lines"] },
+        travel: { n: "05", label: "Elsewhere", title: "Travelling to discover other cultures.", text: "Dublin, a summer school in Lisbon, Biarritz… every trip teaches me another way of living and gives me new ideas.", caps: ["Biarritz", "By the lighthouse", "A break in town"], link: "See my travels" },
+        passions: { n: "06", label: "Passions", title: "Beautiful cars.", text: "I have a soft spot for beautiful cars: the design, the lines, and that same attention to detail.", caps: ["A classic", "Red, obviously", "Perfect lines"] },
         involved: { n: "07", label: "Getting involved", title: "Being where things happen.", text: "I get involved in associations and student life at my school. Galas, events, projects: I'd rather take part than watch.", caption: "Gala night" },
         endTitle: "I never leave anything to chance:",
-        endSerif: "I act to make things happen.",
+        endEmphasis: "I act to make things happen.",
         endText: "At work and in life, I always try to push myself further. If that's what you look for in a team, let's talk.",
         cta: "Get in touch",
         projects: "See my projects",
@@ -64,7 +73,7 @@ function Polaroid({ src, caption, rotate = 0, className = "", ratio = "aspect-[4
             <span className={`block overflow-hidden rounded-xl ${ratio}`}>
                 <img src={src} alt={caption} loading="lazy" className="h-full w-full object-cover" />
             </span>
-            <span className="mt-2 block px-1 font-serif text-sm italic leading-snug text-smoke">{caption}</span>
+            <span className="mt-2 block px-1 text-sm leading-snug text-smoke">{caption}</span>
         </motion.button>
     );
 }
@@ -76,13 +85,14 @@ const Doodle = ({ className = "", d = "M5 40 C 40 5, 80 5, 115 35" }) => (
     </svg>
 );
 
-function Chapter({ c, children, dark = false, testid }) {
+function Chapter({ c, children, motif, testid }) {
     return (
-        <section data-testid={testid} className={`relative py-16 sm:py-24 ${dark ? "" : ""}`}>
+        <section data-testid={testid} className="relative py-16 sm:py-24">
             <Reveal className="relative z-10 max-w-2xl border-l-2 border-blush/40 pl-5 sm:border-0 sm:pl-0">
                 <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-accent">
                     <span className="grid h-9 w-9 place-items-center rounded-full bg-wine font-display text-[11px] text-bone">{c.n}</span>
                     {c.label}
+                    {motif && <Illustration motif={motif} className="ml-1 w-14 sm:w-20" />}
                 </p>
                 <h2 className="mt-4 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl">{c.title}</h2>
                 <p className="mt-4 text-base leading-relaxed text-smoke sm:text-lg">{c.text}</p>
@@ -113,9 +123,9 @@ export default function QuiJeSuis() {
                 <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-12">
                     <div className="lg:col-span-7">
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
-                            <Sparkle size={12} className="text-blush" /> {c.kicker}
+                            <Flourish size={12} className="text-blush" /> {c.kicker}
                         </p>
-                        <h1 data-testid="qjs-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.6rem]">
+                        <h1 data-testid="qjs-title" className="mt-6 font-display text-4xl font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.6rem]">
                             <MaskedLines lines={c.hero} />
                         </h1>
                         <Reveal delay={0.5}>
@@ -130,7 +140,8 @@ export default function QuiJeSuis() {
                         </Reveal>
                     </div>
                     <div className="relative mx-auto w-full max-w-sm lg:col-span-5">
-                        <Polaroid src={M(24)} caption="Clément Faillet--Turon" rotate={3} onOpen={setOpen} testid="qjs-hero-photo" />
+                        <Polaroid src={M(24)} caption="Clément Faillet-Turon" rotate={3} onOpen={setOpen} testid="qjs-hero-photo" />
+                        <Illustration motif="camera" className="absolute -right-3 -top-9 z-20 w-24 rotate-12 sm:w-36" />
                         <div className="absolute -left-4 top-10 z-20 sm:-left-10">
                             <Sticker rotate="-7deg">
                                 <Camera size={13} className="text-blush" /> {PROFILE.contact.instagramHandle}
@@ -169,15 +180,15 @@ export default function QuiJeSuis() {
                             </div>
                             <Reveal className="md:col-span-5">
                                 <blockquote data-testid="qjs-quote" className="relative rounded-[2rem] bg-wine p-8 text-bone sm:p-10">
-                                    <Sparkle size={22} className="absolute right-6 top-6 text-blush-light" />
-                                    <p className="font-serif text-2xl italic leading-[1.35] sm:text-3xl">« {c.quote} »</p>
+                                    <Flourish motif="star" size={22} className="absolute right-6 top-6 text-blush-light" />
+                                    <p className="text-2xl leading-[1.35] sm:text-3xl">« {c.quote} »</p>
                                 </blockquote>
                             </Reveal>
                         </div>
                     </Chapter>
 
                     {/* 02 mountain */}
-                    <Chapter c={c.mountain} testid="qjs-mountain">
+                    <Chapter c={c.mountain} motif="mountain" testid="qjs-mountain">
                         <div className="grid grid-cols-2 gap-5 md:grid-cols-12 md:gap-6">
                             <div className="col-span-2 md:col-span-7">
                                 <Polaroid src={M(11)} caption={c.mountain.caps[0]} rotate={-1.5} ratio="aspect-[4/3]" onOpen={setOpen} testid="qjs-mountain-lead" />
@@ -199,7 +210,7 @@ export default function QuiJeSuis() {
                                                 controls
                                                 preload="metadata"
                                             />
-                                            <p className="font-serif text-sm italic leading-snug text-smoke">{c.mountain.boxCap}</p>
+                                            <p className="text-sm leading-snug text-smoke">{c.mountain.boxCap}</p>
                                         </div>
                                     </div>
                                 </Reveal>
@@ -236,7 +247,7 @@ export default function QuiJeSuis() {
                     </Chapter>
 
                     {/* 04 eye */}
-                    <Chapter c={c.eye} testid="qjs-eye">
+                    <Chapter c={c.eye} motif="camera" testid="qjs-eye">
                         <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
                             <Polaroid src={M(18)} caption={c.eye.caps[0]} rotate={-2} onOpen={setOpen} testid="qjs-eye-1" />
                             <Polaroid src={M(8)} caption={c.eye.caps[1]} rotate={2} onOpen={setOpen} className="md:mt-12" testid="qjs-eye-2" />
@@ -252,7 +263,7 @@ export default function QuiJeSuis() {
                     </Chapter>
 
                     {/* 05 travel */}
-                    <Chapter c={c.travel} testid="qjs-travel">
+                    <Chapter c={c.travel} motif="suitcase" testid="qjs-travel">
                         <div className="grid grid-cols-2 items-start gap-5 md:grid-cols-12">
                             <Polaroid src={M(5)} caption={c.travel.caps[0]} rotate={-2} onOpen={setOpen} className="md:col-span-4" testid="qjs-travel-1" />
                             <Polaroid src={M(28)} caption={c.travel.caps[1]} rotate={2} onOpen={setOpen} className="md:col-span-3 md:mt-16" testid="qjs-travel-2" />
@@ -273,7 +284,7 @@ export default function QuiJeSuis() {
                             <Polaroid src={M(6)} caption={c.passions.caps[2]} rotate={-2} ratio="aspect-[4/3]" onOpen={setOpen} testid="qjs-car-3" />
                             <Reveal className="flex items-center gap-3 rounded-3xl border border-blush/30 bg-blush-soft p-6 md:col-span-2">
                                 <Car size={22} className="shrink-0 text-accent" />
-                                <p className="font-serif text-lg italic leading-snug text-ink">{c.passions.text}</p>
+                                <p className="text-lg leading-snug text-ink">{c.passions.text}</p>
                             </Reveal>
                         </div>
                     </Chapter>
@@ -291,9 +302,9 @@ export default function QuiJeSuis() {
             <section className="px-5 pb-24 pt-8 sm:px-8">
                 <Reveal className="mx-auto max-w-6xl">
                     <div className="dotted-grid relative overflow-hidden rounded-[2.5rem] bg-wine px-6 py-16 text-bone sm:px-14">
-                        <Sparkle size={28} className="animate-spin-slower absolute right-10 top-10 text-blush-light" />
-                        <h2 data-testid="qjs-closing" className="max-w-3xl font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">
-                            {c.endTitle} <span className="font-serif font-semibold italic tracking-normal">{c.endSerif}</span>
+                        <Illustration motif="flower" className="absolute right-2 top-2 w-14 rotate-12 sm:right-6 sm:top-5 sm:w-24" />
+                        <h2 data-testid="qjs-closing" className="max-w-3xl font-display text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl">
+                            {c.endTitle} <span className="title-accent">{c.endEmphasis}</span>
                         </h2>
                         <p className="mt-5 max-w-xl text-bone/80">{c.endText}</p>
                         <div className="mt-9 flex flex-wrap gap-3">
@@ -314,7 +325,7 @@ export default function QuiJeSuis() {
                         <div onClick={(e) => e.stopPropagation()} className="max-w-4xl">
                             <img src={open.src} alt={open.caption} className="max-h-[80vh] w-auto max-w-full rounded-2xl object-contain" />
                             <div className="mt-4 flex items-center justify-between gap-4">
-                                <p className="font-serif text-lg italic text-bone">{open.caption}</p>
+                                <p className="text-lg text-bone">{open.caption}</p>
                                 <button onClick={() => setOpen(null)} aria-label="Fermer" data-testid="qjs-lightbox-close" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-blush/50 text-bone hover:bg-blush hover:text-wine">
                                     <X size={18} />
                                 </button>

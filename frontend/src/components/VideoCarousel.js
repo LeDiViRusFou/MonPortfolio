@@ -8,7 +8,7 @@ export default function VideoCarousel() {
     const [playing, setPlaying] = useState(null);
     const items = [
         VIDEOS[0],
-        { id: FEATURED_VIDEO.id, title: FEATURED_VIDEO.title, note: t("Reels, TikTok & YouTube Shorts — bootcamp Bachelor 1"), impact: FEATURED_VIDEO.impact },
+        { id: FEATURED_VIDEO.id, title: FEATURED_VIDEO.title, note: t("Reels, TikTok & YouTube Shorts: bootcamp Bachelor 1"), impact: FEATURED_VIDEO.impact },
         ...VIDEOS.slice(1),
     ];
 
@@ -46,7 +46,7 @@ export default function VideoCarousel() {
                                 <button
                                     onClick={() => setPlaying(v.id)}
                                     data-testid={`video-play-${v.id}`}
-                                    aria-label={`${t("Lire la vidéo")} — ${v.title}`}
+                                    aria-label={`${t("Lire la vidéo")}: ${v.title}`}
                                     className="group absolute inset-0"
                                 >
                                     <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt={v.title} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />

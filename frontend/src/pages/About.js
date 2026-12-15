@@ -32,8 +32,8 @@ export default function About() {
                             </p>
                         </Reveal>
                         <Reveal delay={0.1}>
-                            <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-                                {t("Bonjour, moi c'est")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">Clément</span>.
+                            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+                                {t("Bonjour, moi c'est")} <span className="title-accent">Clément</span>.
                             </h1>
                         </Reveal>
                         <Reveal delay={0.2}>

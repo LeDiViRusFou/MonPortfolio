@@ -8,9 +8,9 @@ export let PROFILE = {
     titleLong: "Brand & Content Strategist: marque, e-commerce, photo & vidéo",
     school: "ESC Clermont",
     heroLines: [
-        { text: "Le digital, avec", serif: false },
-        { text: "de la tendresse", serif: true },
-        { text: "& de l'audace.", serif: false },
+        { text: "Je construis des" },
+        { text: "marques et je crée" },
+        { text: "leurs images.", emphasis: true },
     ],
     intro:
         "Je construis des marques, de l'identité visuelle aux photos, vidéos et boutiques en ligne. Étudiant en 2e année de Bachelor Marketing Digital & E-commerce Management à Clermont SB et fondateur de Songes Câlins, je cherche un stage de 5 mois (du 1er avril au 30 août), puis une alternance pour ma 3e année.",

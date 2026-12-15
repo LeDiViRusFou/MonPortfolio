@@ -4,9 +4,9 @@ export const EN_OVERRIDES = {
         role: "Second-year Bachelor student in Digital Marketing & E-commerce Management",
         titleLong: "Brand & Content Strategist: brand, e-commerce, photo & video",
         heroLines: [
-            { text: "Digital, made with", serif: false },
-            { text: "tenderness", serif: true },
-            { text: "& a bit of nerve.", serif: false },
+            { text: "I build brands" },
+            { text: "and create" },
+            { text: "their visuals.", emphasis: true },
         ],
         intro:
             "I build brands, from visual identity to photos, videos and online stores. Second-year Bachelor student in Digital Marketing & E-commerce Management at Clermont SB and founder of Songes Câlins, I'm looking for a 5-month internship (April 1 to August 30), then a work-study placement for my third year.",

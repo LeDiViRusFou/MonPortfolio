@@ -28,7 +28,7 @@ function Hero() {
                     </Reveal>
                     <h1
                         data-testid="hero-title"
-                            className="mt-6 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-[3.3rem] xl:text-[3.8rem]"
+                            className="mt-6 font-display text-4xl font-bold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-[3.3rem] xl:text-[3.8rem]"
                     >
                         <MaskedLines lines={PROFILE.heroLines} />
                     </h1>
@@ -115,7 +115,7 @@ function SongesFeature() {
                                     <Flourish size={13} className="text-blush" /> {t("Projet personnel · E-commerce")}
                                 </p>
                                 <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-                                    Songes <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">Câlins</span>
+                                    Songes <span className="title-accent">Câlins</span>
                                 </h2>
                                 <p className="mt-5 text-base leading-relaxed text-smoke">
                                     {t("Ma boutique en ligne de veilleuses pour bébés et enfants : lapin, licorne ou tortue, un petit compagnon lumineux qui prend place dans le rituel du soir. Je l'ai construite de A à Z, du choix des modèles au service client.")}
@@ -276,8 +276,8 @@ function WhoTeaser() {
                         <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-accent">
                             <Flourish size={13} className="text-blush" /> {t("Qui je suis ?")}
                         </p>
-                        <h2 className="mt-3 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl">
-                            {t("Un aventurier, un photographe,")} <span className="font-serif font-semibold italic tracking-normal pr-[0.08em]">{t("un amoureux de la vie.")}</span>
+                        <h2 className="mt-3 font-display text-3xl font-bold leading-[1.12] tracking-tight text-ink sm:text-4xl">
+                            <span className="title-accent">{t("La photo, la montagne")}</span> {t("et le reste.")}
                         </h2>
                         <p className="mt-4 max-w-md text-base leading-relaxed text-smoke">{t("Montagne, escalade, photo, voyages, voitures… et la timidité que j'ai appris à transformer en force.")}</p>
                         <span className="mt-7 inline-flex items-center gap-2 rounded-full bg-wine px-6 py-3 text-sm font-bold text-bone transition-transform duration-300 group-hover:scale-[1.04]">
@@ -295,7 +295,7 @@ function WhoTeaser() {
                                 <span className="block aspect-[4/5] overflow-hidden rounded-xl">
                                     <img src={src} alt={cap} loading="lazy" className="h-full w-full object-cover" />
                                 </span>
-                                <span className="mt-1.5 block px-1 font-serif text-xs italic text-smoke">{cap}</span>
+                                <span className="mt-1.5 block px-1 text-xs text-smoke">{cap}</span>
                             </span>
                         ))}
                     </div>

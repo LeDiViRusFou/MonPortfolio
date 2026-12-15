@@ -56,8 +56,8 @@ export default function Gallery() {
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
                             <Flourish size={12} className="text-blush" /> {t("Galerie")}
                         </p>
-                        <h1 className="mt-6 max-w-3xl font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-                            {t("Mes visuels,")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">{t("sans filtre")}</span>.
+                        <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+                            {t("Photos, vidéos et")} <span className="title-accent">{t("créations visuelles")}</span>.
                         </h1>
                         <p className="mt-5 max-w-2xl text-base leading-relaxed text-smoke">
                             {t("Mes créations perso, les planches de mes projets d'école et des expérimentations. Songes Câlins a sa propre vitrine dans le site. Cliquez pour agrandir.")}

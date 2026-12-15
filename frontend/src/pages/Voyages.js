@@ -24,7 +24,7 @@ function Trip({ v, onOpen, flip }) {
                             <MapPin size={13} className="text-blush" /> {v.country} · {v.when}
                         </p>
                         <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">{v.city}</h2>
-                        <p className="mt-1 font-serif text-lg italic leading-relaxed text-smoke">{v.school}</p>
+                        <p className="mt-1 text-lg leading-relaxed text-smoke">{v.school}</p>
                         <div className="mt-5 space-y-4 text-base leading-relaxed text-smoke">
                             {v.text.map((p, i) => (
                                 <p key={i}>{p}</p>
@@ -59,8 +59,8 @@ export default function Voyages() {
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
                             <Flourish size={12} className="text-blush" /> {t("Voyages")}
                         </p>
-                        <h1 className="mt-6 max-w-3xl font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">
-                            {t("Apprendre ailleurs,")} <span className="font-serif font-semibold italic tracking-normal pr-[0.08em]">{t("en vrai")}</span>.
+                        <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl">
+                            {t("De Dublin")} <span className="title-accent">{t("à Lisbonne")}</span>.
                         </h1>
                         <p className="mt-5 max-w-2xl text-base leading-relaxed text-smoke">
                             {t("Un séjour d'études, une summer school, deux cultures et beaucoup de photos. Cliquez pour agrandir.")}

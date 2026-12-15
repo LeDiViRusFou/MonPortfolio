@@ -51,8 +51,8 @@ export default function Contact() {
                             <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
                                 <Flourish size={12} className="text-blush" /> Contact
                             </p>
-                            <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-                                {t("Écrivez-moi,")} <span className="font-serif italic font-semibold tracking-normal pr-[0.08em]">{t("vraiment")}</span>.
+                            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+                                {t("On parle de")} <span className="title-accent">{t("votre projet ?")}</span>
                             </h1>
                             <p className="mt-5 text-base leading-relaxed text-smoke">
                                 {t("Pour un stage de cinq mois, une alternance en 3e année ou juste pour parler e-commerce autour d'un café. Le formulaire arrive directement chez moi, je réponds à tout.")}

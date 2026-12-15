@@ -40,7 +40,7 @@ export default function TravelMap() {
                         <text x={k === "cf" ? p.x : p.x + 16} y={k === "cf" ? p.y + 32 : p.y - 14} textAnchor={k === "cf" ? "middle" : "start"} className="font-display" fontSize="15" fontWeight="800" fill="rgb(var(--c-ink))">
                             {p[l] || p.fr}
                         </text>
-                        <text x={k === "cf" ? p.x : p.x + 16} y={k === "cf" ? p.y + 48 : p.y + 4} textAnchor={k === "cf" ? "middle" : "start"} fontSize="11" fontStyle="italic" fill="rgb(var(--c-smoke))" fontFamily="Playfair Display, serif">
+                        <text x={k === "cf" ? p.x : p.x + 16} y={k === "cf" ? p.y + 48 : p.y + 4} textAnchor={k === "cf" ? "middle" : "start"} className="font-body" fontSize="11" fill="rgb(var(--c-smoke))">
                             {p.note[l] || p.note.fr}
                         </text>
                     </motion.g>

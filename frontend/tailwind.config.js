@@ -67,9 +67,8 @@ module.exports = {
                 accent: "rgb(var(--c-accent) / <alpha-value>)",
             },
             fontFamily: {
-                display: ["Syne", "sans-serif"],
-                serif: ['"Playfair Display"', "Georgia", "serif"],
-                body: ['"Plus Jakarta Sans"', "sans-serif"],
+                display: ['"Bricolage Grotesque"', "system-ui", "sans-serif"],
+                body: ["Chivo", "system-ui", "sans-serif"],
             },
             keyframes: {
                 "accordion-down": {

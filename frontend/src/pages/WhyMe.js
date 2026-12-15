@@ -172,7 +172,7 @@ export default function WhyMe() {
                         <h1 data-testid="whyme-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink [overflow-wrap:anywhere] sm:text-5xl">
                             {c.title(company)}
                         </h1>
-                        <p className="mt-8 font-serif text-xl italic leading-relaxed text-ink">{c.hello(company)}</p>
+                        <p className="mt-8 text-xl leading-relaxed text-ink">{c.hello(company)}</p>
                         <p data-testid="whyme-intro" className="mt-4 text-base leading-relaxed text-smoke sm:text-lg">{c.intro(role)}</p>
                     </IllustratedHeading>
                 </Reveal>
@@ -202,7 +202,7 @@ export default function WhyMe() {
                     <Reveal className="mt-10">
                         <div data-testid="whyme-why-you" className="rounded-3xl bg-ivory-card p-8">
                             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-blush">{c.whyYou}</p>
-                            <p className="mt-3 whitespace-pre-line font-serif text-lg italic leading-relaxed text-ink">{why}</p>
+                            <p className="mt-3 whitespace-pre-line text-lg leading-relaxed text-ink">{why}</p>
                         </div>
                     </Reveal>
                 )}
@@ -225,7 +225,7 @@ export default function WhyMe() {
 
                 <Reveal className="mt-10">
                     <p className="text-base leading-relaxed text-smoke">{c.closing}</p>
-                    <p className="mt-4 font-serif text-2xl italic text-ink">Clément Faillet-Turon</p>
+                    <p className="mt-4 text-2xl text-ink">Clément Faillet-Turon</p>
                     <p className="mt-1 text-sm text-smoke">
                         {PROFILE.contact.email} · {PROFILE.contact.phone}
                     </p>

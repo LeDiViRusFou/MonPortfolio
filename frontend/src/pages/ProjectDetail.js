@@ -38,7 +38,7 @@ export default function ProjectDetail() {
                         <h1 className="mt-3 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-5xl lg:text-6xl">
                             {p.title}
                         </h1>
-                        <p className="mt-4 max-w-2xl font-serif text-lg italic leading-relaxed text-smoke sm:text-xl">{p.tagline}</p>
+                        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-smoke sm:text-xl">{p.tagline}</p>
                     </IllustratedHeading>
                 </Reveal>
 
@@ -101,7 +101,7 @@ export default function ProjectDetail() {
                             <Reveal>
                                 <div className="rounded-3xl bg-ivory-card p-8">
                                     <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-blush">{t("Ce que j'en retiens")}</p>
-                                    <p className="mt-3 font-serif text-lg italic leading-relaxed text-ink">{p.learnings}</p>
+                                    <p className="mt-3 text-lg leading-relaxed text-ink">{p.learnings}</p>
                                 </div>
                             </Reveal>
                         )}
@@ -125,7 +125,7 @@ export default function ProjectDetail() {
 
                         {p.placeholderNote && (
                             <Reveal>
-                                <div className="rounded-2xl border-2 border-dashed border-blush/50 bg-ivory-light p-6 text-sm italic text-smoke">
+                                <div className="rounded-2xl border-2 border-dashed border-blush/50 bg-ivory-light p-6 text-sm text-smoke">
                                     {p.placeholderNote}
                                 </div>
                             </Reveal>
@@ -153,7 +153,7 @@ export default function ProjectDetail() {
                             <Flourish size={24} className="absolute right-8 top-8 text-blush-light" />
                             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-blush-light">{t("Ils en parlent")}</p>
                             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-bone/80">{p.quote.context}</p>
-                            <blockquote className="mt-6 font-serif text-xl italic leading-relaxed sm:text-2xl" lang="en">
+                            <blockquote className="mt-6 text-xl leading-relaxed sm:text-2xl" lang="en">
                                 « {p.quote.text} »
                             </blockquote>
                             {p.quote.translation && <p className="mt-4 text-sm leading-relaxed text-bone/70">{p.quote.translation}</p>}

@@ -22,14 +22,14 @@ export const Reveal = ({ children, delay = 0, y = 28, className = "", once = tru
 export const MaskedLines = ({ lines, className = "", lineClassName = "" }) => (
     <span className={className} aria-label={lines.map((l) => l.text).join(" ")}>
         {lines.map((line, i) => (
-            <span key={i} className={`block overflow-hidden pb-[0.12em] pr-[0.12em] -mb-[0.06em] ${line.serif ? "leading-[1.15]" : ""} ${lineClassName}`}>
+            <span key={i} className={`block overflow-hidden pb-[0.12em] pr-[0.12em] -mb-[0.06em] ${lineClassName}`}>
                 <motion.span
-                    className={`block ${line.serif ? "font-serif italic font-medium tracking-normal" : ""}`}
+                    className="block"
                     initial={{ y: "115%" }}
                     animate={{ y: "0%" }}
                     transition={{ duration: 0.95, delay: 0.15 + i * 0.16, ease: [0.16, 1, 0.3, 1] }}
                 >
-                    {line.text}
+                    {line.emphasis ? <span className="title-accent">{line.text}</span> : line.text}
                 </motion.span>
             </span>
         ))}

@@ -12,7 +12,11 @@ const M = (n) => `/images/moi/m${n}.jpg`;
 const COPY = {
     fr: {
         kicker: "Qui je suis ?",
-        hero: [{ text: "Un aventurier," }, { text: "un photographe,", serif: true }, { text: "un amoureux de la vie." }],
+        hero: [
+            { text: "Un appareil photo," },
+            { text: "des chaussures de rando", emphasis: true },
+            { text: "et l'envie de sortir." },
+        ],
         heroText: "Je vois la beauté dans les détails. J'aime voyager, découvrir des cultures, ma région et ses montagnes, la musique, les voitures. Et je suis toujours en première ligne pour essayer quelque chose de nouveau.",
         tags: ["Montagne", "Escalade", "Callisthénie", "Musculation", "Photo", "Musique", "Voitures", "Vie associative"],
         before: { n: "01", label: "Avant", title: "Autrefois, j'étais un grand timide.", text: "Je ne sortais pas de chez moi, et j'enviais les autres. Puis il y a eu un long travail sur moi : apprendre à surpasser mes faiblesses, et en faire mes forces.", caption: "Un ami, que j'ai photographié dans le noir" },
@@ -24,14 +28,18 @@ const COPY = {
         passions: { n: "06", label: "Passions", title: "Les belles voitures.", text: "J'ai un faible pour les belles voitures : le design, les lignes, toujours le soin du détail.", caps: ["Un classique", "Le rouge, évidemment", "Des lignes parfaites"] },
         involved: { n: "07", label: "S'impliquer", title: "Être là où les choses se passent.", text: "Je m'implique dans les associations et la vie de mon école. Galas, événements, projets : je préfère participer plutôt que regarder.", caption: "Soir de gala" },
         endTitle: "Je ne laisse jamais rien au hasard :",
-        endSerif: "j'agis pour que les choses se passent.",
+        endEmphasis: "j'agis pour que les choses se passent.",
         endText: "Dans le pro comme dans la vie perso, je cherche toujours à me dépasser. Si c'est ce que vous cherchez dans une équipe, parlons-en.",
         cta: "Me contacter",
         projects: "Voir mes projets",
     },
     en: {
         kicker: "Who am I?",
-        hero: [{ text: "An adventurer," }, { text: "a photographer,", serif: true }, { text: "in love with life." }],
+        hero: [
+            { text: "A camera," },
+            { text: "a pair of hiking boots", emphasis: true },
+            { text: "and the urge to get outdoors." },
+        ],
         heroText: "I see beauty in the details. I love travelling, discovering cultures, my region and its mountains, music, cars. And I'm always first in line to try something new.",
         tags: ["Mountains", "Climbing", "Calisthenics", "Weight training", "Photo", "Music", "Cars", "Student life"],
         before: { n: "01", label: "Before", title: "I used to be very shy.", text: "I didn't go out, and I envied other people. Then came a long journey of working on myself: learning to overcome my weaknesses, and turn them into strengths.", caption: "A friend I photographed in the dark" },
@@ -43,7 +51,7 @@ const COPY = {
         passions: { n: "06", label: "Passions", title: "Beautiful cars.", text: "I have a soft spot for beautiful cars: the design, the lines, and that same attention to detail.", caps: ["A classic", "Red, obviously", "Perfect lines"] },
         involved: { n: "07", label: "Getting involved", title: "Being where things happen.", text: "I get involved in associations and student life at my school. Galas, events, projects: I'd rather take part than watch.", caption: "Gala night" },
         endTitle: "I never leave anything to chance:",
-        endSerif: "I act to make things happen.",
+        endEmphasis: "I act to make things happen.",
         endText: "At work and in life, I always try to push myself further. If that's what you look for in a team, let's talk.",
         cta: "Get in touch",
         projects: "See my projects",
@@ -65,7 +73,7 @@ function Polaroid({ src, caption, rotate = 0, className = "", ratio = "aspect-[4
             <span className={`block overflow-hidden rounded-xl ${ratio}`}>
                 <img src={src} alt={caption} loading="lazy" className="h-full w-full object-cover" />
             </span>
-            <span className="mt-2 block px-1 font-serif text-sm italic leading-snug text-smoke">{caption}</span>
+            <span className="mt-2 block px-1 text-sm leading-snug text-smoke">{caption}</span>
         </motion.button>
     );
 }
@@ -117,7 +125,7 @@ export default function QuiJeSuis() {
                         <p className="inline-flex items-center gap-2 rounded-full border border-blush/40 bg-ivory-light px-4 py-2 text-[11px] font-bold uppercase tracking-[0.16em] text-accent">
                             <Flourish size={12} className="text-blush" /> {c.kicker}
                         </p>
-                        <h1 data-testid="qjs-title" className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.6rem]">
+                        <h1 data-testid="qjs-title" className="mt-6 font-display text-4xl font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.6rem]">
                             <MaskedLines lines={c.hero} />
                         </h1>
                         <Reveal delay={0.5}>
@@ -173,7 +181,7 @@ export default function QuiJeSuis() {
                             <Reveal className="md:col-span-5">
                                 <blockquote data-testid="qjs-quote" className="relative rounded-[2rem] bg-wine p-8 text-bone sm:p-10">
                                     <Flourish motif="star" size={22} className="absolute right-6 top-6 text-blush-light" />
-                                    <p className="font-serif text-2xl italic leading-[1.35] sm:text-3xl">« {c.quote} »</p>
+                                    <p className="text-2xl leading-[1.35] sm:text-3xl">« {c.quote} »</p>
                                 </blockquote>
                             </Reveal>
                         </div>
@@ -202,7 +210,7 @@ export default function QuiJeSuis() {
                                                 controls
                                                 preload="metadata"
                                             />
-                                            <p className="font-serif text-sm italic leading-snug text-smoke">{c.mountain.boxCap}</p>
+                                            <p className="text-sm leading-snug text-smoke">{c.mountain.boxCap}</p>
                                         </div>
                                     </div>
                                 </Reveal>
@@ -276,7 +284,7 @@ export default function QuiJeSuis() {
                             <Polaroid src={M(6)} caption={c.passions.caps[2]} rotate={-2} ratio="aspect-[4/3]" onOpen={setOpen} testid="qjs-car-3" />
                             <Reveal className="flex items-center gap-3 rounded-3xl border border-blush/30 bg-blush-soft p-6 md:col-span-2">
                                 <Car size={22} className="shrink-0 text-accent" />
-                                <p className="font-serif text-lg italic leading-snug text-ink">{c.passions.text}</p>
+                                <p className="text-lg leading-snug text-ink">{c.passions.text}</p>
                             </Reveal>
                         </div>
                     </Chapter>
@@ -295,8 +303,8 @@ export default function QuiJeSuis() {
                 <Reveal className="mx-auto max-w-6xl">
                     <div className="dotted-grid relative overflow-hidden rounded-[2.5rem] bg-wine px-6 py-16 text-bone sm:px-14">
                         <Illustration motif="flower" className="absolute right-2 top-2 w-14 rotate-12 sm:right-6 sm:top-5 sm:w-24" />
-                        <h2 data-testid="qjs-closing" className="max-w-3xl font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">
-                            {c.endTitle} <span className="font-serif font-semibold italic tracking-normal">{c.endSerif}</span>
+                        <h2 data-testid="qjs-closing" className="max-w-3xl font-display text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl">
+                            {c.endTitle} <span className="title-accent">{c.endEmphasis}</span>
                         </h2>
                         <p className="mt-5 max-w-xl text-bone/80">{c.endText}</p>
                         <div className="mt-9 flex flex-wrap gap-3">
@@ -317,7 +325,7 @@ export default function QuiJeSuis() {
                         <div onClick={(e) => e.stopPropagation()} className="max-w-4xl">
                             <img src={open.src} alt={open.caption} className="max-h-[80vh] w-auto max-w-full rounded-2xl object-contain" />
                             <div className="mt-4 flex items-center justify-between gap-4">
-                                <p className="font-serif text-lg italic text-bone">{open.caption}</p>
+                                <p className="text-lg text-bone">{open.caption}</p>
                                 <button onClick={() => setOpen(null)} aria-label="Fermer" data-testid="qjs-lightbox-close" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-blush/50 text-bone hover:bg-blush hover:text-wine">
                                     <X size={18} />
                                 </button>

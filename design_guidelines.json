@@ -10,7 +10,7 @@
   },
   "design_archetype": {
     "archetype_id": "ARCHETYPE_5_LUXURY_Y2K_FUSION",
-    "description": "Fusion entre l'énergie nostalgique et futuriste de l'an 2000 (chromes, bulles 3D luisantes, étoiles à 4 branches, stickers) et l'élégance éditoriale d'un magazine de design contemporain (fond ivoire chaud, bordeaux profond, typographie serif théâtrale et sans-serif structurée). Le résultat est joyeux, ultra-personnel, lisible et résolument professionnel.",
+    "description": "Fusion entre l'énergie nostalgique et futuriste de l'an 2000 (chromes, bulles 3D luisantes, étoiles à 4 branches, stickers) et l'élégance éditoriale d'un magazine de design contemporain (fond ivoire chaud, bordeaux profond, titres en sans-serif expressive et texte courant sobre). Le résultat est joyeux, ultra-personnel, lisible et résolument professionnel.",
     "anti_patterns_avoided": [
       "Inter ou Roboto pour les titres majeurs (interdit)",
       "Mode sombre cyberpunk néon criard ou dégradés violets tech génériques (#7351B7 banni)",
@@ -47,29 +47,37 @@
     }
   },
   "typography": {
-    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap",
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Chivo:wght@400..800&display=swap",
     "display_font": {
-      "family": "'Syne', sans-serif",
+      "family": "'Bricolage Grotesque', sans-serif",
       "usage": "Titres principaux (H1, H2), monogramme, nombres clés et accents Y2K",
-      "weights": ["700", "800"],
+      "weights": [
+        "700",
+        "800"
+      ],
       "letter_spacing": "tracking-tight"
     },
-    "editorial_serif_font": {
-      "family": "'Playfair Display', serif",
-      "usage": "Mots d'emphase stylisés en italique dans les phrases d'accroche pour casser le rythme froid et insuffler du charme français",
-      "weights": ["600 italic"]
+    "title_emphasis": {
+      "class": "title-accent",
+      "usage": "Un mot ou une expression en gras droit, sur un trait rose derrière le bas des lettres.",
+      "weight": "800"
     },
     "body_font": {
-      "family": "'Plus Jakarta Sans', sans-serif",
+      "family": "'Chivo', sans-serif",
       "usage": "Corps de texte, navigation, étiquettes, boutons, fiches de cas",
-      "weights": ["400", "500", "600", "700"],
+      "weights": [
+        "400",
+        "500",
+        "600",
+        "700"
+      ],
       "letter_spacing": "tracking-normal"
     },
     "scale_hierarchy": {
-      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold font-['Syne'] leading-[1.08] tracking-tight",
-      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold font-['Syne'] leading-[1.15] tracking-tight",
-      "subsection_h3": "text-xl sm:text-2xl font-bold font-['Syne'] leading-snug",
-      "card_h4": "text-lg sm:text-xl font-semibold font-['Plus_Jakarta_Sans']",
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-bold font-display leading-[1.08] tracking-tight",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold font-display leading-[1.15] tracking-tight",
+      "subsection_h3": "text-xl sm:text-2xl font-bold font-display leading-snug",
+      "card_h4": "text-lg sm:text-xl font-semibold font-body",
       "body": "text-base leading-relaxed text-[#524348]",
       "body_small": "text-sm leading-normal text-[#524348]",
       "badge_overline": "text-xs font-bold uppercase tracking-[0.18em] text-[#4A0E17]"
@@ -121,7 +129,7 @@
         "Teaser Appel à l'Action & Téléchargement CV"
       ],
       "hero_layout": {
-        "visual_structure": "Grille asymétrique 12 colonnes. Gauche (col-span-7) : Surtitre avec badge brillant 'ÉTUDIANT MARKETING DIGITAL & E-COMMERCE', Titre H1 cinétique découpé en 3 lignes masquées, sous-titre éditorial en Playfair Display, double CTA. Droite (col-span-5) : Cadre portrait 3D avec bordure rose dusty, stickers Y2K flottants ('Songes Câlins Founder', 'ROI +310%', 'Shopify Pro'), et étincelle chrome animée.",
+        "visual_structure": "Grille asymétrique 12 colonnes. Gauche (col-span-7) : Surtitre avec badge brillant 'ÉTUDIANT MARKETING DIGITAL & E-COMMERCE', Titre H1 cinétique découpé en 3 lignes masquées, mots clés en gras avec un surlignage rose, double CTA. Droite (col-span-5) : Cadre portrait 3D avec bordure rose dusty, stickers Y2K flottants ('Songes Câlins Founder', 'ROI +310%', 'Shopify Pro'), et étincelle chrome animée.",
         "french_copy": {
           "eyebrow": "✦ CLÉMENT FAILLET-TURON — PORTFOLIO 2025",
           "headline_line_1": "Façonner l'E-commerce",
@@ -135,7 +143,7 @@
       "editorial_marquee": {
         "library": "react-fast-marquee",
         "speed": 35,
-        "style": "bg-[#FAF0EE] border-y border-[#D88C9A]/30 py-4 text-[#4A0E17] font-['Syne'] text-sm tracking-wider uppercase font-bold",
+        "style": "bg-[#FAF0EE] border-y border-[#D88C9A]/30 py-4 text-[#4A0E17] font-display text-sm tracking-wider uppercase font-bold",
         "items": [
           "✦ E-COMMERCE SHOPIFY",
           "✦ GROWTH & SOCIAL ADS",
